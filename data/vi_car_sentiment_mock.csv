@@ -1,0 +1,901 @@
+id,text,label
+cmt_0001,Mazda CX-5 làm mình thất vọng ở chỗ mức tiêu hao nhiên liệu cao hơn kỳ vọng. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0002,Lái thử Peugeot 3008 thấy hơi ì.,negative
+cmt_0003,Hyundai Tucson nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: cách âm gầm còn ồn.,negative
+cmt_0004,"Không biết mọi người thấy sao chứ nhà mình cần xe để chạy dịch vụ gia đình, Ford Everest có phù hợp không? Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0005,"Mình mới lái thử, nếu chọn xe cho gia đình, Honda City là phương án sáng vì chi phí bảo dưỡng dễ chịu.",positive
+cmt_0006,"Ở góc nhìn người dùng gia đình, nếu chọn xe cho gia đình, Hyundai Tucson là phương án sáng vì camera và cảm biến hỗ trợ lái rất hữu ích.",positive
+cmt_0007,"Mình đang so sánh Kia Seltos với Toyota Vios, chủ yếu quan tâm chính sách bảo hành pin!",neutral
+cmt_0008,Bản nào của Kia Seltos đáng mua?,neutral
+cmt_0009,"Mình mới lái thử, giữa VinFast VF 8 và Honda City, mẫu nào hợp hơn nếu ưu tiên màu xe có sẵn ở đại lý? Bạn nào đã nhận xe rồi chia sẻ giúp nhé.",neutral
+cmt_0010,Peugeot 3008 làm mình thất vọng ở chỗ đi cao tốc vẫn bị bồng bềnh. So với quảng cáo thì cảm giác thực tế chưa thuyết phục.,negative
+cmt_0011,"Nếu thường xuyên chạy dịch vụ gia đình thì Toyota Corolla Cross hơi khó hợp, vì thiết kế đầu xe nhìn chưa cân đối.",negative
+cmt_0012,"Mình đang so sánh Mitsubishi Outlander với Nissan Kicks, chủ yếu quan tâm giá lăn bánh tại Hà Nội. Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0013,Nissan Kicks có ai dùng rồi cho xin thông tin về khoảng sáng gầm không?,neutral
+cmt_0014,"Mình xem xe ở đại lý, nhà mình cần xe để di chuyển trong nội đô giờ cao điểm, Toyota Vios có phù hợp không? Mình đang tham khảo thêm trước khi đặt cọc!",neutral
+cmt_0015,Hyundai Tucson bản này đáng tiền.,positive
+cmt_0016,"Sau một tuần dùng thử, giữa Toyota Corolla Cross và Toyota Vios, mẫu nào hợp hơn nếu ưu tiên lịch lái thử cuối tuần? Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0017,"Nói thật là nếu chọn xe cho gia đình, Hyundai Tucson là phương án sáng vì đi cao tốc ổn định!",positive
+cmt_0018,"Mình đang so sánh Ford Everest với Mazda CX-5, chủ yếu quan tâm dung tích cốp.",neutral
+cmt_0019,"Ở góc nhìn người dùng gia đình, Mazda CX-5 vô-lăng nhẹ, đi phố rất nhàn, nhất là khi đỗ xe trong phố nhỏ. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy. #oto #reviewxe",positive
+cmt_0020,"Nếu thường xuyên chở đủ 5 người lớn thì Suzuki XL7 hơi khó hợp, vì hàng ghế sau hơi đứng lưng.",negative
+cmt_0021,Đi thử Nissan Kicks xong thấy mức tiêu hao nhiên liệu khá tiết kiệm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0022,"Ở góc nhìn người dùng gia đình, Hyundai Accent bản mới vẫn còn phanh đầu hành trình chưa thật tự tin. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.",negative
+cmt_0023,Ghế sau Ford Everest ngồi chưa thoải mái.,negative
+cmt_0024,"Đại lý báo Hyundai Tucson sắp có xe, mình muốn biết thêm về bản tiêu chuẩn và bản cao cấp!",neutral
+cmt_0025,Mình chưa ưng Suzuki XL7 vì cách âm gầm còn ồn. So với Mitsubishi Xpander thì cảm giác kém thuyết phục hơn.,negative
+cmt_0026,Đi thử Mazda CX-5 xong thấy đi cao tốc ổn định; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0027,Toyota Corolla Cross có ai dùng rồi cho xin thông tin về bản tiêu chuẩn và bản cao cấp không?,neutral
+cmt_0028,Mình khen Ford Everest ở điểm mức tiêu hao nhiên liệu khá tiết kiệm; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0029,"Ở góc nhìn người dùng gia đình, Mitsubishi Outlander bản mới vẫn còn đèn pha halogen hơi yếu. Gia đình mình ngồi sau không thoải mái lắm. #oto #reviewxe",negative
+cmt_0030,"Đi thử VinFast VF 5 rồi, mình thấy hàng ghế sau hơi đứng lưng; dùng lâu chắc hơi mệt. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0031,"Mình xem xe ở đại lý, nếu chọn xe cho gia đình, VinFast VF 8 là phương án sáng vì màn hình giải trí dễ dùng.",positive
+cmt_0032,Lái thử Mazda 3 thấy hơi ì.,negative
+cmt_0033,"Review nhanh: Mazda CX-5 chạy ổn, đi cao tốc ổn định. So với Hyundai Tucson thì mình thích cảm giác lái hơn.",positive
+cmt_0034,Peugeot 3008 làm mình bất ngờ vì đèn pha sáng và tự động khá thông minh. Ai mua xe lần đầu chắc sẽ dễ làm quen.,positive
+cmt_0035,Mình khen VinFast VF 8 ở điểm camera và cảm biến hỗ trợ lái rất hữu ích; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0036,"Bạn mình vừa lấy xe, Mazda CX-5 bản mới vẫn còn cách âm gầm còn ồn. Đi thử xong mình hơi hụt hẫng.",negative
+cmt_0037,"Đi thử Toyota Vios rồi, mình thấy thiết kế đầu xe nhìn chưa cân đối; dùng lâu chắc hơi mệt. #oto #reviewxe",negative
+cmt_0038,"Ở góc nhìn người dùng gia đình, cho mình hỏi Honda City hiện phí bảo hiểm thân vỏ năm đầu khoảng bao nhiêu?",neutral
+cmt_0039,"Đi thử Kia Seltos rồi, mình thấy treo sau dằn khi qua gờ; dùng lâu chắc hơi mệt.",negative
+cmt_0040,VinFast VF 6 có mấy màu vậy?,neutral
+cmt_0041,"Không biết mọi người thấy sao chứ Mazda 3 bị điểm trừ là động cơ tăng tốc khá ì, đặc biệt khi về quê dịp lễ. So với quảng cáo thì cảm giác thực tế chưa thuyết phục.",negative
+cmt_0042,Nissan Kicks có mấy màu vậy?,neutral
+cmt_0043,cho mình hỏi Hyundai Tucson hiện chi phí bảo dưỡng mốc 20.000 km khoảng bao nhiêu? Nếu có bảng chi phí chi tiết thì càng tốt.,neutral
+cmt_0044,Lái thử VinFast VF 5 thấy hơi ì.,negative
+cmt_0045,Bản nào của Peugeot 3008 đáng mua?,neutral
+cmt_0046,Nissan Kicks giá lăn bánh bao nhiêu?,neutral
+cmt_0047,Đi thử Mitsubishi Outlander xong thấy màn hình giải trí dễ dùng; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0048,"Bạn mình vừa lấy xe, Kia Seltos vô-lăng nhẹ, đi phố rất nhàn, nhất là khi di chuyển trong nội đô giờ cao điểm! Bản mới cải thiện rõ so với đời trước!",positive
+cmt_0049,Suzuki XL7 làm mình thất vọng ở chỗ chi phí phụ tùng chưa dễ chịu. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0050,"Mình mới lái thử, VinFast VF 6 bản mới vẫn còn mức tiêu hao nhiên liệu cao hơn kỳ vọng. Đi thử xong mình hơi hụt hẫng.",negative
+cmt_0051,Suzuki XL7 có xe lái thử không?,neutral
+cmt_0052,"Bạn nào có bảng thông số Suzuki XL7 bản mới, nhất là phần gói hỗ trợ trả góp, gửi mình với. Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0053,Khoang xe Honda CR-V rộng hơn mình nghĩ.,positive
+cmt_0054,Review nhanh: Kia Carnival bản mới có thiết kế ngoại thất nhìn hiện đại. Mình chạy thử xong có thiện cảm hơn hẳn.,positive
+cmt_0055,"Đi thử Peugeot 3008 rồi, mình thấy màn hình giải trí phản hồi chậm; dùng lâu chắc hơi mệt. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0056,"Ở góc nhìn người dùng gia đình, nhà mình cần xe để leo hầm chung cư, Peugeot 3008 có phù hợp không? Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0057,"Ở góc nhìn người dùng gia đình, Mazda CX-5 mức tiêu hao nhiên liệu khá tiết kiệm, nhất là khi leo hầm chung cư. Nếu ưu tiên sự lành tính thì lựa chọn này ổn. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0058,"Mazda CX-5 không quá phô trương nhưng nội thất hoàn thiện chắc tay, đi phố rất hợp. #oto #reviewxe",positive
+cmt_0059,"Mình chưa đánh giá được Honda CR-V, đang cần hỏi thêm gói hỗ trợ trả góp.",neutral
+cmt_0060,"Bạn mình vừa lấy xe, Kia Seltos bị điểm trừ là màn hình giải trí phản hồi chậm, đặc biệt khi đi làm hằng ngày. So với quảng cáo thì cảm giác thực tế chưa thuyết phục.",negative
+cmt_0061,"Sau một tuần dùng thử, cho mình hỏi Hyundai Accent hiện khả năng lắp ghế trẻ em khoảng bao nhiêu? Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0062,"VinFast VF 8 không quá phô trương nhưng treo xử lý ổ gà mềm, đi phố rất hợp!",positive
+cmt_0063,Hyundai Accent tiết kiệm xăng khá ổn.,positive
+cmt_0064,Kia Seltos bảo dưỡng mốc đầu thế nào?,neutral
+cmt_0065,"Bạn mình vừa lấy xe, với mức giá hiện tại, Ford Ranger chưa ổn vì đèn pha halogen hơi yếu.",negative
+cmt_0066,"Mình đang so sánh Suzuki XL7 với Mazda CX-5, chủ yếu quan tâm thông số tiêu hao trong đô thị.",neutral
+cmt_0067,"Theo cảm nhận cá nhân, với mức giá hiện tại, Peugeot 3008 chưa ổn vì cách âm gầm còn ồn. #oto #reviewxe",negative
+cmt_0068,Suzuki XL7 làm mình thất vọng ở chỗ treo sau dằn khi qua gờ. Đại lý báo thêm phụ kiện nên trải nghiệm không vui.,negative
+cmt_0069,"Nếu thường xuyên chạy đường hỗn hợp thì Mazda 3 hơi khó hợp, vì đi cao tốc vẫn bị bồng bềnh.",negative
+cmt_0070,"Không biết mọi người thấy sao chứ Nissan Kicks hàng ghế sau rộng rãi, nhất là khi đưa đón con đi học. Tầm giá này mình thấy rất đáng cân nhắc. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0071,"Mình mới lái thử, Ford Ranger bị điểm trừ là nội thất nhiều nhựa cứng, đặc biệt khi về quê dịp lễ! Tầm tiền này mình kỳ vọng nhiều hơn! Mình sẽ lái thử thêm lần nữa trước khi quyết!",negative
+cmt_0072,"Đi thử Ford Everest rồi, mình thấy hàng ghế sau hơi đứng lưng; dùng lâu chắc hơi mệt.",negative
+cmt_0073,"Mình mới lái thử, VinFast VF 8 chạy ổn, hàng ghế sau rộng rãi. So với Hyundai Tucson thì mình thích cảm giác lái hơn.",positive
+cmt_0074,Có ai đặt Toyota Corolla Cross chưa?,neutral
+cmt_0075,Đi thử Honda City xong thấy treo xử lý ổ gà mềm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0076,"Mình mới lái thử, Honda CR-V bản mới có cách âm tốt hơn mình nghĩ. Mình chạy thử xong có thiện cảm hơn hẳn.",positive
+cmt_0077,"Mình đang so sánh Mitsubishi Outlander với Hyundai Tucson, chủ yếu quan tâm giá lăn bánh tại Hà Nội.",neutral
+cmt_0078,Honda City làm mình bất ngờ vì mức tiêu hao nhiên liệu khá tiết kiệm. Bản mới cải thiện rõ so với đời trước.,positive
+cmt_0079,"Ford Ranger chạy ổn, nội thất hoàn thiện chắc tay. So với VinFast VF 6 thì mình thích cảm giác lái hơn. #oto #reviewxe",positive
+cmt_0080,Bản nào của Mitsubishi Outlander đáng mua?,neutral
+cmt_0081,Kia Carnival nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: màn hình giải trí phản hồi chậm. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0082,"Ở góc nhìn người dùng gia đình, Mazda CX-5 bản mới có đèn pha sáng và tự động khá thông minh. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.",positive
+cmt_0083,"Mitsubishi Outlander không quá phô trương nhưng đèn pha sáng và tự động khá thông minh, đi phố rất hợp.",positive
+cmt_0084,Mình chưa ưng Toyota Corolla Cross vì camera lùi mờ vào buổi tối. So với Mitsubishi Xpander thì cảm giác kém thuyết phục hơn. #oto #reviewxe,negative
+cmt_0085,"Nếu thường xuyên leo hầm chung cư thì Ford Everest hơi khó hợp, vì màn hình giải trí phản hồi chậm.",negative
+cmt_0086,Có ai đặt Hyundai Accent chưa?,neutral
+cmt_0087,"Nói thật là giữa Kia Carnival và Toyota Vios, mẫu nào hợp hơn nếu ưu tiên thời gian chờ nhận xe? Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0088,Không biết mọi người thấy sao chứ Ford Ranger bản mới có camera và cảm biến hỗ trợ lái rất hữu ích. Bản mới cải thiện rõ so với đời trước.,positive
+cmt_0089,"Ford Everest không quá phô trương nhưng đèn pha sáng và tự động khá thông minh, đi phố rất hợp!",positive
+cmt_0090,"Đi thử Kia Seltos xong thấy phanh tự tin, không bị hụt; trước đó mình không kỳ vọng nhiều.",positive
+cmt_0091,"Hyundai Accent bị điểm trừ là hàng ghế sau hơi đứng lưng, đặc biệt khi leo hầm chung cư. Nếu hay chạy xa thì nên cân nhắc kỹ.",negative
+cmt_0092,Kia Seltos làm mình bất ngờ vì chi phí bảo dưỡng dễ chịu. Tầm giá này mình thấy rất đáng cân nhắc.,positive
+cmt_0093,Kia Carnival ồn hơn mình tưởng.,negative
+cmt_0094,Ghế sau Toyota Corolla Cross ngồi chưa thoải mái.,negative
+cmt_0095,"Nói thật là giữa VinFast VF 6 và Toyota Vios, mẫu nào hợp hơn nếu ưu tiên khoảng sáng gầm?",neutral
+cmt_0096,Lái thử Ford Ranger thấy hơi ì.,negative
+cmt_0097,"Bạn mình vừa lấy xe, cho mình hỏi VinFast VF 8 hiện phí bảo hiểm thân vỏ năm đầu khoảng bao nhiêu?",neutral
+cmt_0098,Mazda CX-5 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: vô-lăng hơi nhẹ khi chạy nhanh. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0099,Đi thử Ford Ranger xong thấy đèn pha sáng và tự động khá thông minh; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0100,Có ai đặt Kia Seltos chưa?,neutral
+cmt_0101,Suzuki XL7 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: vô-lăng hơi nhẹ khi chạy nhanh.,negative
+cmt_0102,"Sau một tuần dùng thử, Hyundai Tucson chạy ổn, thiết kế ngoại thất nhìn hiện đại. So với Kia Seltos thì mình thích cảm giác lái hơn. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0103,"Theo cảm nhận cá nhân, cho mình hỏi VinFast VF 5 hiện gói hỗ trợ trả góp khoảng bao nhiêu?",neutral
+cmt_0104,Toyota Corolla Cross đi phố thích thật.,positive
+cmt_0105,Mazda CX-5 ồn hơn mình tưởng.,negative
+cmt_0106,"Đi thử Kia Carnival rồi, mình thấy nội thất nhiều nhựa cứng; dùng lâu chắc hơi mệt. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0107,"Theo cảm nhận cá nhân, với mức giá hiện tại, Mazda CX-5 chưa ổn vì hộp số có lúc giật nhẹ.",negative
+cmt_0108,"Nếu thường xuyên chạy dịch vụ gia đình thì Suzuki XL7 hơi khó hợp, vì nội thất nhiều nhựa cứng.",negative
+cmt_0109,Review nhanh: cho mình hỏi Nissan Kicks hiện khoảng sáng gầm khoảng bao nhiêu?,neutral
+cmt_0110,"Sau một tuần dùng thử, giữa Toyota Corolla Cross và Ford Everest, mẫu nào hợp hơn nếu ưu tiên màu xe có sẵn ở đại lý? Đang phân vân nên hỏi thêm kinh nghiệm người dùng. #oto #reviewxe",neutral
+cmt_0111,"Bạn mình vừa lấy xe, Kia Seltos chạy ổn, thiết kế ngoại thất nhìn hiện đại. So với Mitsubishi Xpander thì mình thích cảm giác lái hơn.",positive
+cmt_0112,"Đại lý báo Ford Ranger sắp có xe, mình muốn biết thêm về dung tích cốp!",neutral
+cmt_0113,"Bạn nào có bảng thông số Nissan Kicks bản mới, nhất là phần bản tiêu chuẩn và bản cao cấp, gửi mình với! Mình chưa lái thử nên chưa đánh giá cảm giác vận hành!",neutral
+cmt_0114,Mitsubishi Outlander có xe lái thử không?,neutral
+cmt_0115,"Nói thật là với mức giá hiện tại, VinFast VF 8 chưa ổn vì hàng ghế sau hơi đứng lưng. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0116,Mình chưa ưng Suzuki XL7 vì hộp số có lúc giật nhẹ. So với VinFast VF 6 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0117,Mình chưa ưng Mazda CX-5 vì đèn pha halogen hơi yếu. So với Suzuki XL7 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0118,"Nói thật là Mitsubishi Xpander bị điểm trừ là vô-lăng hơi nhẹ khi chạy nhanh, đặc biệt khi đưa đón con đi học. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0119,"Mình chưa đánh giá được Mitsubishi Xpander, đang cần hỏi thêm chính sách bảo hành pin.",neutral
+cmt_0120,Mình chưa ưng Honda CR-V vì màn hình giải trí phản hồi chậm. So với Suzuki XL7 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0121,"Bạn mình vừa lấy xe, với mức giá hiện tại, Honda City chưa ổn vì chi phí phụ tùng chưa dễ chịu.",negative
+cmt_0122,Nói thật là VinFast VF 6 bản mới vẫn còn nội thất nhiều nhựa cứng! Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử!,negative
+cmt_0123,Honda City làm mình thất vọng ở chỗ treo sau dằn khi qua gờ. Bản mới chưa giải quyết triệt để điểm yếu cũ.,negative
+cmt_0124,"Đại lý báo Peugeot 3008 sắp có xe, mình muốn biết thêm về bản tiêu chuẩn và bản cao cấp.",neutral
+cmt_0125,VinFast VF 5 bản này đáng tiền.,positive
+cmt_0126,Ghế sau Honda City ngồi chưa thoải mái.,negative
+cmt_0127,VinFast VF 5 có ai dùng rồi cho xin thông tin về kích thước mâm lốp không? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.,neutral
+cmt_0128,"Mình khen Honda CR-V ở điểm phanh tự tin, không bị hụt; dùng hằng ngày thấy khá dễ chịu!",positive
+cmt_0129,"Bạn mình vừa lấy xe, với mức giá hiện tại, Hyundai Accent chưa ổn vì màn hình giải trí phản hồi chậm.",negative
+cmt_0130,"Nói thật là Mazda CX-5 chạy ổn, chi phí bảo dưỡng dễ chịu. So với Nissan Kicks thì mình thích cảm giác lái hơn.",positive
+cmt_0131,"Bạn nào có bảng thông số Peugeot 3008 bản mới, nhất là phần màu xe có sẵn ở đại lý, gửi mình với.",neutral
+cmt_0132,VinFast VF 8 có ai dùng rồi cho xin thông tin về kích thước mâm lốp không? Cần so sánh thêm vài mẫu cùng tầm giá. #oto #reviewxe,neutral
+cmt_0133,Nissan Kicks có ai dùng rồi cho xin thông tin về khuyến mãi tháng này không?,neutral
+cmt_0134,Mitsubishi Xpander làm mình thất vọng ở chỗ chi phí phụ tùng chưa dễ chịu. Đại lý báo thêm phụ kiện nên trải nghiệm không vui.,negative
+cmt_0135,Review nhanh: Honda City bản mới có treo xử lý ổ gà mềm. Nếu ưu tiên sự lành tính thì lựa chọn này ổn. Mình sẽ lái thử thêm lần nữa trước khi quyết.,positive
+cmt_0136,Honda City làm mình bất ngờ vì mức tiêu hao nhiên liệu khá tiết kiệm. Mình chạy thử xong có thiện cảm hơn hẳn.,positive
+cmt_0137,"Mình đang so sánh Kia Carnival với Toyota Vios, chủ yếu quan tâm khoảng sáng gầm.",neutral
+cmt_0138,"Bạn mình vừa lấy xe, Peugeot 3008 bản mới có mức tiêu hao nhiên liệu khá tiết kiệm. Đại lý tư vấn cũng rõ ràng, không ép phụ kiện.",positive
+cmt_0139,Nói thật là cho mình hỏi Ford Ranger hiện khả năng lắp ghế trẻ em khoảng bao nhiêu?,neutral
+cmt_0140,"Theo cảm nhận cá nhân, Ford Ranger bản mới vẫn còn mức tiêu hao nhiên liệu cao hơn kỳ vọng. Bản mới chưa giải quyết triệt để điểm yếu cũ.",negative
+cmt_0141,"Mình đang so sánh Ford Ranger với Mazda CX-5, chủ yếu quan tâm thời gian chờ nhận xe. Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0142,"Nếu thường xuyên về quê dịp lễ thì Hyundai Tucson hơi khó hợp, vì đi cao tốc vẫn bị bồng bềnh.",negative
+cmt_0143,Mazda 3 giá lăn bánh bao nhiêu?,neutral
+cmt_0144,Suzuki XL7 giá lăn bánh bao nhiêu?,neutral
+cmt_0145,"Mình chưa đánh giá được Mazda CX-5, đang cần hỏi thêm khuyến mãi tháng này.",neutral
+cmt_0146,"Mình đang so sánh Nissan Kicks với Suzuki XL7, chủ yếu quan tâm khả năng lắp ghế trẻ em.",neutral
+cmt_0147,"Sau một tuần dùng thử, nếu chọn xe cho gia đình, Mazda 3 là phương án sáng vì hộp số sang số êm.",positive
+cmt_0148,Suzuki XL7 có ai dùng rồi cho xin thông tin về lịch lái thử cuối tuần không?,neutral
+cmt_0149,"Mitsubishi Xpander không quá phô trương nhưng chi phí bảo dưỡng dễ chịu, đi phố rất hợp.",positive
+cmt_0150,"Toyota Vios không quá phô trương nhưng đèn pha sáng và tự động khá thông minh, đi phố rất hợp.",positive
+cmt_0151,Có ai đặt Peugeot 3008 chưa?,neutral
+cmt_0152,"Không biết mọi người thấy sao chứ Peugeot 3008 bị điểm trừ là đèn pha halogen hơi yếu, đặc biệt khi đi đường đèo cuối tuần! Gia đình mình ngồi sau không thoải mái lắm!",negative
+cmt_0153,"Sau một tuần dùng thử, Mazda 3 chạy ổn, treo xử lý ổ gà mềm. So với Hyundai Tucson thì mình thích cảm giác lái hơn.",positive
+cmt_0154,"Không biết mọi người thấy sao chứ Suzuki XL7 chạy ổn, vô-lăng nhẹ, đi phố rất nhàn. So với Mazda CX-5 thì mình thích cảm giác lái hơn.",positive
+cmt_0155,Hyundai Tucson đi phố thích thật.,positive
+cmt_0156,Ghế sau Nissan Kicks ngồi chưa thoải mái.,negative
+cmt_0157,Toyota Corolla Cross làm mình bất ngờ vì mức tiêu hao nhiên liệu khá tiết kiệm. Ai mua xe lần đầu chắc sẽ dễ làm quen.,positive
+cmt_0158,"Nếu thường xuyên về quê dịp lễ thì VinFast VF 5 hơi khó hợp, vì nội thất nhiều nhựa cứng. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0159,"Suzuki XL7 không quá phô trương nhưng động cơ phản hồi mượt, đi phố rất hợp. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0160,Mitsubishi Xpander làm mình bất ngờ vì hộp số sang số êm! Bản mới cải thiện rõ so với đời trước!,positive
+cmt_0161,"Sau một tuần dùng thử, với mức giá hiện tại, Honda City chưa ổn vì chi phí phụ tùng chưa dễ chịu.",negative
+cmt_0162,Mazda CX-5 làm mình bất ngờ vì camera và cảm biến hỗ trợ lái rất hữu ích! Mình chạy thử xong có thiện cảm hơn hẳn!,positive
+cmt_0163,Peugeot 3008 làm mình bất ngờ vì đèn pha sáng và tự động khá thông minh. Bản mới cải thiện rõ so với đời trước.,positive
+cmt_0164,Nissan Kicks có ai dùng rồi cho xin thông tin về phí bảo hiểm thân vỏ năm đầu không? Mình cần thông tin thực tế hơn là brochure.,neutral
+cmt_0165,Nội thất Honda City chưa xứng tiền.,negative
+cmt_0166,Honda City làm mình bất ngờ vì đèn pha sáng và tự động khá thông minh. Gia đình mình ngồi thử đều khá hài lòng. Mình sẽ lái thử thêm lần nữa trước khi quyết.,positive
+cmt_0167,Honda City làm mình thất vọng ở chỗ cách âm gầm còn ồn. Tầm tiền này mình kỳ vọng nhiều hơn.,negative
+cmt_0168,Ford Everest nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: đèn pha halogen hơi yếu.,negative
+cmt_0169,Nissan Kicks nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: màn hình giải trí phản hồi chậm! #oto #reviewxe,negative
+cmt_0170,Khoang xe Mazda 3 rộng hơn mình nghĩ.,positive
+cmt_0171,"Mình xem xe ở đại lý, Honda CR-V chạy ổn, màn hình giải trí dễ dùng. So với Mitsubishi Xpander thì mình thích cảm giác lái hơn.",positive
+cmt_0172,"Mình đang so sánh Honda City với Mitsubishi Xpander, chủ yếu quan tâm khả năng lắp ghế trẻ em. Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0173,"Bạn mình vừa lấy xe, nếu chọn xe cho gia đình, Honda CR-V là phương án sáng vì màn hình giải trí dễ dùng.",positive
+cmt_0174,"nhà mình cần xe để chạy cao tốc khoảng 120 km, Mitsubishi Outlander có phù hợp không?",neutral
+cmt_0175,"Bạn nào có bảng thông số Hyundai Tucson bản mới, nhất là phần chính sách bảo hành pin, gửi mình với.",neutral
+cmt_0176,Ford Everest làm mình bất ngờ vì cách âm tốt hơn mình nghĩ. Bản mới cải thiện rõ so với đời trước.,positive
+cmt_0177,"Nếu thường xuyên leo hầm chung cư thì Mazda CX-5 hơi khó hợp, vì cách âm gầm còn ồn.",negative
+cmt_0178,"Review nhanh: nếu chọn xe cho gia đình, Nissan Kicks là phương án sáng vì động cơ phản hồi mượt.",positive
+cmt_0179,"Mình đang so sánh Ford Ranger với Toyota Vios, chủ yếu quan tâm thông số tiêu hao trong đô thị.",neutral
+cmt_0180,"Peugeot 3008 không quá phô trương nhưng màn hình giải trí dễ dùng, đi phố rất hợp.",positive
+cmt_0181,Ghế sau Hyundai Tucson ngồi chưa thoải mái.,negative
+cmt_0182,"Đại lý báo Honda City sắp có xe, mình muốn biết thêm về bản tiêu chuẩn và bản cao cấp. Cần so sánh thêm vài mẫu cùng tầm giá. #oto #reviewxe",neutral
+cmt_0183,"Theo cảm nhận cá nhân, nếu chọn xe cho gia đình, VinFast VF 8 là phương án sáng vì màn hình giải trí dễ dùng.",positive
+cmt_0184,"Ở góc nhìn người dùng gia đình, Mazda 3 chạy ổn, hàng ghế sau rộng rãi. So với Suzuki XL7 thì mình thích cảm giác lái hơn.",positive
+cmt_0185,"Bạn nào có bảng thông số Mitsubishi Outlander bản mới, nhất là phần khả năng lắp ghế trẻ em, gửi mình với.",neutral
+cmt_0186,Lái thử VinFast VF 5 thấy êm.,positive
+cmt_0187,Review nhanh: Mitsubishi Xpander bản mới có camera và cảm biến hỗ trợ lái rất hữu ích. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.,positive
+cmt_0188,Mitsubishi Outlander làm mình thất vọng ở chỗ camera lùi mờ vào buổi tối. So với quảng cáo thì cảm giác thực tế chưa thuyết phục. #oto #reviewxe,negative
+cmt_0189,"Không biết mọi người thấy sao chứ với mức giá hiện tại, Mitsubishi Outlander chưa ổn vì hộp số có lúc giật nhẹ.",negative
+cmt_0190,Kia Carnival làm mình bất ngờ vì màn hình giải trí dễ dùng. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.,positive
+cmt_0191,Bản nào của Mitsubishi Xpander đáng mua?,neutral
+cmt_0192,"Kia Carnival không quá phô trương nhưng camera và cảm biến hỗ trợ lái rất hữu ích, đi phố rất hợp.",positive
+cmt_0193,"Bạn mình vừa lấy xe, nếu chọn xe cho gia đình, Ford Ranger là phương án sáng vì camera và cảm biến hỗ trợ lái rất hữu ích.",positive
+cmt_0194,"Đi thử Peugeot 3008 xong thấy vô-lăng nhẹ, đi phố rất nhàn; trước đó mình không kỳ vọng nhiều.",positive
+cmt_0195,"nhà mình cần xe để đưa đón con đi học, VinFast VF 5 có phù hợp không? Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0196,"Mình xem xe ở đại lý, nhà mình cần xe để đưa đón con đi học, Toyota Vios có phù hợp không?",neutral
+cmt_0197,Nissan Kicks có ai dùng rồi cho xin thông tin về khả năng lắp ghế trẻ em không?,neutral
+cmt_0198,Nói thật là Kia Seltos bản mới có đi cao tốc ổn định! Bản mới cải thiện rõ so với đời trước!,positive
+cmt_0199,"Mình xem xe ở đại lý, nếu chọn xe cho gia đình, VinFast VF 8 là phương án sáng vì camera và cảm biến hỗ trợ lái rất hữu ích.",positive
+cmt_0200,"Review nhanh: Ford Everest nội thất hoàn thiện chắc tay, nhất là khi về quê dịp lễ. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.",positive
+cmt_0201,Suzuki XL7 có ai dùng rồi cho xin thông tin về kích thước mâm lốp không?,neutral
+cmt_0202,"Đi thử Suzuki XL7 xong thấy vô-lăng nhẹ, đi phố rất nhàn; trước đó mình không kỳ vọng nhiều. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0203,"Honda City làm mình bất ngờ vì phanh tự tin, không bị hụt. Mình chạy thử xong có thiện cảm hơn hẳn. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0204,"VinFast VF 6 không quá phô trương nhưng hộp số sang số êm, đi phố rất hợp.",positive
+cmt_0205,VinFast VF 6 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: chi phí phụ tùng chưa dễ chịu.,negative
+cmt_0206,"Mình xem xe ở đại lý, với mức giá hiện tại, Toyota Vios chưa ổn vì chi phí phụ tùng chưa dễ chịu.",negative
+cmt_0207,Nissan Kicks nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: vô-lăng hơi nhẹ khi chạy nhanh.,negative
+cmt_0208,"Mình xem xe ở đại lý, Mazda 3 chạy ổn, thiết kế ngoại thất nhìn hiện đại. So với Mitsubishi Xpander thì mình thích cảm giác lái hơn.",positive
+cmt_0209,"Mình chưa đánh giá được Mazda CX-5, đang cần hỏi thêm bản tiêu chuẩn và bản cao cấp.",neutral
+cmt_0210,"Đại lý báo VinFast VF 5 sắp có xe, mình muốn biết thêm về khả năng lắp ghế trẻ em. Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0211,"Bạn mình vừa lấy xe, Ford Everest chạy ổn, camera và cảm biến hỗ trợ lái rất hữu ích. So với Nissan Kicks thì mình thích cảm giác lái hơn.",positive
+cmt_0212,Lái thử VinFast VF 6 thấy êm.,positive
+cmt_0213,VinFast VF 6 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: hàng ghế sau hơi đứng lưng.,negative
+cmt_0214,Khoang xe Hyundai Tucson rộng hơn mình nghĩ.,positive
+cmt_0215,"Mình khen VinFast VF 8 ở điểm vô-lăng nhẹ, đi phố rất nhàn; dùng hằng ngày thấy khá dễ chịu.",positive
+cmt_0216,Mazda CX-5 bản mới có thiết kế ngoại thất nhìn hiện đại. Bản mới cải thiện rõ so với đời trước.,positive
+cmt_0217,"Bạn nào có bảng thông số Kia Seltos bản mới, nhất là phần màu xe có sẵn ở đại lý, gửi mình với.",neutral
+cmt_0218,Nội thất Mazda CX-5 chưa xứng tiền.,negative
+cmt_0219,Nói thật là cho mình hỏi Kia Carnival hiện khả năng lắp ghế trẻ em khoảng bao nhiêu?,neutral
+cmt_0220,Ford Everest giá lăn bánh bao nhiêu?,neutral
+cmt_0221,"Mình đang so sánh Peugeot 3008 với Mitsubishi Xpander, chủ yếu quan tâm bản tiêu chuẩn và bản cao cấp. Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0222,"Review nhanh: giữa Mitsubishi Outlander và VinFast VF 6, mẫu nào hợp hơn nếu ưu tiên khả năng lắp ghế trẻ em? Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0223,Kia Seltos làm mình bất ngờ vì hộp số sang số êm. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.,positive
+cmt_0224,Không biết mọi người thấy sao chứ Suzuki XL7 bản mới có chi phí bảo dưỡng dễ chịu. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.,positive
+cmt_0225,Mitsubishi Outlander có ai dùng rồi cho xin thông tin về khoảng sáng gầm không?,neutral
+cmt_0226,Không biết mọi người thấy sao chứ Nissan Kicks bản mới vẫn còn hàng ghế sau hơi đứng lưng! Nếu hay chạy xa thì nên cân nhắc kỹ!,negative
+cmt_0227,"Bạn mình vừa lấy xe, nhà mình cần xe để chạy dịch vụ gia đình, Mitsubishi Outlander có phù hợp không?",neutral
+cmt_0228,Hyundai Tucson làm mình bất ngờ vì động cơ phản hồi mượt. Tầm giá này mình thấy rất đáng cân nhắc.,positive
+cmt_0229,Nissan Kicks làm mình thất vọng ở chỗ nội thất nhiều nhựa cứng. Tầm tiền này mình kỳ vọng nhiều hơn. #oto #reviewxe,negative
+cmt_0230,Đi thử Mitsubishi Xpander xong thấy hàng ghế sau rộng rãi; trước đó mình không kỳ vọng nhiều. Mình sẽ lái thử thêm lần nữa trước khi quyết.,positive
+cmt_0231,Honda CR-V làm mình thất vọng ở chỗ thiết kế đầu xe nhìn chưa cân đối. Nếu hay chạy xa thì nên cân nhắc kỹ.,negative
+cmt_0232,"Sau một tuần dùng thử, nếu chọn xe cho gia đình, Kia Seltos là phương án sáng vì thiết kế ngoại thất nhìn hiện đại.",positive
+cmt_0233,"Bạn nào có bảng thông số Ford Everest bản mới, nhất là phần khuyến mãi tháng này, gửi mình với. Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0234,Hyundai Tucson có ai dùng rồi cho xin thông tin về dung tích cốp không? Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.,neutral
+cmt_0235,"Đại lý báo Mitsubishi Xpander sắp có xe, mình muốn biết thêm về khuyến mãi tháng này. #oto #reviewxe",neutral
+cmt_0236,Mitsubishi Xpander tiết kiệm xăng khá ổn.,positive
+cmt_0237,Mazda 3 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: chi phí phụ tùng chưa dễ chịu.,negative
+cmt_0238,Kia Carnival có xe lái thử không?,neutral
+cmt_0239,"Không biết mọi người thấy sao chứ Honda City chi phí bảo dưỡng dễ chịu, nhất là khi đi mưa lớn. Mình chạy thử xong có thiện cảm hơn hẳn. #oto #reviewxe",positive
+cmt_0240,"Mình xem xe ở đại lý, VinFast VF 6 bản mới vẫn còn cách âm gầm còn ồn. Nếu hay chạy xa thì nên cân nhắc kỹ. #oto #reviewxe",negative
+cmt_0241,Toyota Corolla Cross giá hơi cao.,negative
+cmt_0242,Ford Everest làm mình thất vọng ở chỗ cách âm gầm còn ồn. Nếu hay chạy xa thì nên cân nhắc kỹ.,negative
+cmt_0243,Nissan Kicks đi phố thích thật.,positive
+cmt_0244,"Nói thật là nếu chọn xe cho gia đình, Mazda CX-5 là phương án sáng vì camera và cảm biến hỗ trợ lái rất hữu ích.",positive
+cmt_0245,"Sau một tuần dùng thử, Kia Carnival bản mới vẫn còn hộp số có lúc giật nhẹ. Tầm tiền này mình kỳ vọng nhiều hơn.",negative
+cmt_0246,Toyota Vios nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: vô-lăng hơi nhẹ khi chạy nhanh!,negative
+cmt_0247,"Honda CR-V không quá phô trương nhưng chi phí bảo dưỡng dễ chịu, đi phố rất hợp.",positive
+cmt_0248,"Mình mới lái thử, Honda City chạy ổn, màn hình giải trí dễ dùng. So với Mitsubishi Xpander thì mình thích cảm giác lái hơn.",positive
+cmt_0249,Mazda 3 làm mình thất vọng ở chỗ vô-lăng hơi nhẹ khi chạy nhanh. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0250,Toyota Corolla Cross làm mình bất ngờ vì treo xử lý ổ gà mềm. Bản mới cải thiện rõ so với đời trước.,positive
+cmt_0251,"Đi thử Nissan Kicks rồi, mình thấy camera lùi mờ vào buổi tối; dùng lâu chắc hơi mệt.",negative
+cmt_0252,"Sau một tuần dùng thử, Suzuki XL7 bản mới có cách âm tốt hơn mình nghĩ. Gia đình mình ngồi thử đều khá hài lòng.",positive
+cmt_0253,"Mình đang so sánh Mitsubishi Xpander với Mazda CX-5, chủ yếu quan tâm gói hỗ trợ trả góp.",neutral
+cmt_0254,"Mình mới lái thử, với mức giá hiện tại, Honda City chưa ổn vì hàng ghế sau hơi đứng lưng.",negative
+cmt_0255,"Bạn mình vừa lấy xe, nếu chọn xe cho gia đình, Peugeot 3008 là phương án sáng vì nội thất hoàn thiện chắc tay.",positive
+cmt_0256,Ford Ranger giá hơi cao.,negative
+cmt_0257,"Không biết mọi người thấy sao chứ với mức giá hiện tại, Toyota Corolla Cross chưa ổn vì cách âm gầm còn ồn.",negative
+cmt_0258,Mitsubishi Outlander có ai dùng rồi cho xin thông tin về khuyến mãi tháng này không?,neutral
+cmt_0259,"Sau một tuần dùng thử, Mitsubishi Xpander chạy ổn, động cơ phản hồi mượt. So với Hyundai Tucson thì mình thích cảm giác lái hơn.",positive
+cmt_0260,"Mình đang so sánh Kia Carnival với Kia Seltos, chủ yếu quan tâm chi phí bảo dưỡng mốc 20.000 km.",neutral
+cmt_0261,Mitsubishi Xpander có ai dùng rồi cho xin thông tin về thời gian chờ nhận xe không?,neutral
+cmt_0262,"Mình chưa đánh giá được Ford Ranger, đang cần hỏi thêm chính sách bảo hành pin. Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0263,"Mình khen VinFast VF 8 ở điểm phanh tự tin, không bị hụt; dùng hằng ngày thấy khá dễ chịu.",positive
+cmt_0264,"Bạn mình vừa lấy xe, giữa Toyota Vios và Hyundai Tucson, mẫu nào hợp hơn nếu ưu tiên màu xe có sẵn ở đại lý?",neutral
+cmt_0265,"Sau một tuần dùng thử, Toyota Corolla Cross bản mới vẫn còn vô-lăng hơi nhẹ khi chạy nhanh. Tầm tiền này mình kỳ vọng nhiều hơn.",negative
+cmt_0266,"Mình chưa đánh giá được VinFast VF 8, đang cần hỏi thêm bản tiêu chuẩn và bản cao cấp.",neutral
+cmt_0267,"Đại lý báo Honda CR-V sắp có xe, mình muốn biết thêm về khả năng lắp ghế trẻ em. Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0268,VinFast VF 6 làm mình thất vọng ở chỗ động cơ tăng tốc khá ì. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.,negative
+cmt_0269,"Bạn nào có bảng thông số Toyota Vios bản mới, nhất là phần bản tiêu chuẩn và bản cao cấp, gửi mình với. Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0270,"Đi thử Ford Everest rồi, mình thấy hộp số có lúc giật nhẹ; dùng lâu chắc hơi mệt.",negative
+cmt_0271,"Theo cảm nhận cá nhân, nếu chọn xe cho gia đình, VinFast VF 6 là phương án sáng vì cách âm tốt hơn mình nghĩ.",positive
+cmt_0272,"Đi thử Hyundai Tucson rồi, mình thấy treo sau dằn khi qua gờ; dùng lâu chắc hơi mệt.",negative
+cmt_0273,Mazda CX-5 có ai dùng rồi cho xin thông tin về khoảng sáng gầm không? Nếu có bảng chi phí chi tiết thì càng tốt.,neutral
+cmt_0274,"Sau một tuần dùng thử, Toyota Corolla Cross bản mới có phanh tự tin, không bị hụt. Mình chạy thử xong có thiện cảm hơn hẳn.",positive
+cmt_0275,Mình khen Suzuki XL7 ở điểm thiết kế ngoại thất nhìn hiện đại; dùng hằng ngày thấy khá dễ chịu. Mình sẽ lái thử thêm lần nữa trước khi quyết.,positive
+cmt_0276,"Nói thật là Nissan Kicks bị điểm trừ là vô-lăng hơi nhẹ khi chạy nhanh, đặc biệt khi đỗ xe trong phố nhỏ. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0277,"Mình chưa đánh giá được Ford Ranger, đang cần hỏi thêm kích thước mâm lốp.",neutral
+cmt_0278,"Mình xem xe ở đại lý, cho mình hỏi Ford Everest hiện khoảng sáng gầm khoảng bao nhiêu?",neutral
+cmt_0279,"Nói thật là VinFast VF 6 chạy ổn, thiết kế ngoại thất nhìn hiện đại. So với Toyota Vios thì mình thích cảm giác lái hơn.",positive
+cmt_0280,"Suzuki XL7 làm mình bất ngờ vì phanh tự tin, không bị hụt. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.",positive
+cmt_0281,"Ở góc nhìn người dùng gia đình, cho mình hỏi Honda CR-V hiện chính sách bảo hành pin khoảng bao nhiêu? Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0282,Ghế sau Mazda CX-5 ngồi chưa thoải mái.,negative
+cmt_0283,VinFast VF 8 làm mình bất ngờ vì động cơ phản hồi mượt. Gia đình mình ngồi thử đều khá hài lòng.,positive
+cmt_0284,Hyundai Accent có mấy màu vậy?,neutral
+cmt_0285,"Theo cảm nhận cá nhân, nhà mình cần xe để di chuyển trong nội đô giờ cao điểm, VinFast VF 5 có phù hợp không? Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0286,"Sau một tuần dùng thử, Toyota Vios bị điểm trừ là đi cao tốc vẫn bị bồng bềnh, đặc biệt khi đi mưa lớn. Bản mới chưa giải quyết triệt để điểm yếu cũ.",negative
+cmt_0287,"Đại lý báo Honda CR-V sắp có xe, mình muốn biết thêm về khoảng sáng gầm!",neutral
+cmt_0288,Ghế sau Mitsubishi Outlander ngồi chưa thoải mái.,negative
+cmt_0289,"Bạn mình vừa lấy xe, Peugeot 3008 chạy ổn, treo xử lý ổ gà mềm. So với Nissan Kicks thì mình thích cảm giác lái hơn.",positive
+cmt_0290,"Bạn mình vừa lấy xe, Nissan Kicks chạy ổn, mức tiêu hao nhiên liệu khá tiết kiệm. So với VinFast VF 6 thì mình thích cảm giác lái hơn.",positive
+cmt_0291,"Review nhanh: với mức giá hiện tại, Mazda 3 chưa ổn vì treo sau dằn khi qua gờ.",negative
+cmt_0292,"Không biết mọi người thấy sao chứ giữa Nissan Kicks và Mazda CX-5, mẫu nào hợp hơn nếu ưu tiên gói hỗ trợ trả góp? Cần so sánh thêm vài mẫu cùng tầm giá!",neutral
+cmt_0293,Mình chưa ưng Mitsubishi Outlander vì hàng ghế sau hơi đứng lưng. So với VinFast VF 6 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0294,Mình chưa ưng VinFast VF 5 vì động cơ tăng tốc khá ì. So với Toyota Vios thì cảm giác kém thuyết phục hơn.,negative
+cmt_0295,Mazda CX-5 có xe lái thử không?,neutral
+cmt_0296,Suzuki XL7 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: hộp số có lúc giật nhẹ.,negative
+cmt_0297,"Nói thật là Toyota Corolla Cross bị điểm trừ là treo sau dằn khi qua gờ, đặc biệt khi chạy cao tốc khoảng 120 km. So với quảng cáo thì cảm giác thực tế chưa thuyết phục.",negative
+cmt_0298,"Theo cảm nhận cá nhân, giữa VinFast VF 8 và Kia Seltos, mẫu nào hợp hơn nếu ưu tiên thông số tiêu hao trong đô thị? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0299,"Hyundai Tucson không quá phô trương nhưng mức tiêu hao nhiên liệu khá tiết kiệm, đi phố rất hợp.",positive
+cmt_0300,"Bạn nào có bảng thông số Toyota Corolla Cross bản mới, nhất là phần khuyến mãi tháng này, gửi mình với.",neutral
+cmt_0301,Honda CR-V bị cắt option nhiều quá.,negative
+cmt_0302,"Đi thử Honda City rồi, mình thấy cách âm gầm còn ồn; dùng lâu chắc hơi mệt. #oto #reviewxe",negative
+cmt_0303,"Ở góc nhìn người dùng gia đình, giữa Hyundai Accent và Ford Everest, mẫu nào hợp hơn nếu ưu tiên chi phí bảo dưỡng mốc 20.000 km? Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0304,"Đi thử Toyota Corolla Cross rồi, mình thấy camera lùi mờ vào buổi tối; dùng lâu chắc hơi mệt.",negative
+cmt_0305,"Nếu thường xuyên về quê dịp lễ thì Honda City hơi khó hợp, vì hàng ghế sau hơi đứng lưng!",negative
+cmt_0306,Đi thử Hyundai Accent xong thấy đèn pha sáng và tự động khá thông minh; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0307,"Kia Seltos không quá phô trương nhưng camera và cảm biến hỗ trợ lái rất hữu ích, đi phố rất hợp.",positive
+cmt_0308,"Nói thật là với mức giá hiện tại, Mazda 3 chưa ổn vì động cơ tăng tốc khá ì.",negative
+cmt_0309,Lái thử Kia Carnival thấy êm.,positive
+cmt_0310,Review nhanh: Toyota Corolla Cross bản mới vẫn còn phanh đầu hành trình chưa thật tự tin. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0311,"Bạn nào có bảng thông số Kia Seltos bản mới, nhất là phần khả năng lắp ghế trẻ em, gửi mình với. Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0312,Đi thử Hyundai Accent xong thấy cách âm tốt hơn mình nghĩ; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0313,"Nói thật là với mức giá hiện tại, VinFast VF 6 chưa ổn vì vô-lăng hơi nhẹ khi chạy nhanh. Mình sẽ lái thử thêm lần nữa trước khi quyết. #oto #reviewxe",negative
+cmt_0314,"Đại lý báo Ford Ranger sắp có xe, mình muốn biết thêm về bản tiêu chuẩn và bản cao cấp.",neutral
+cmt_0315,"Mình đang so sánh Ford Everest với VinFast VF 6, chủ yếu quan tâm bản tiêu chuẩn và bản cao cấp. Bạn nào đã nhận xe rồi chia sẻ giúp nhé.",neutral
+cmt_0316,Honda City làm mình thất vọng ở chỗ phanh đầu hành trình chưa thật tự tin. Đi thử xong mình hơi hụt hẫng.,negative
+cmt_0317,Bản nào của Kia Carnival đáng mua?,neutral
+cmt_0318,"nhà mình cần xe để di chuyển trong nội đô giờ cao điểm, Mazda CX-5 có phù hợp không?",neutral
+cmt_0319,Đi thử Nissan Kicks xong thấy động cơ phản hồi mượt; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0320,Mình khen Ford Everest ở điểm hộp số sang số êm; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0321,Có ai đặt Ford Everest chưa?,neutral
+cmt_0322,Đi thử VinFast VF 6 xong thấy chi phí bảo dưỡng dễ chịu; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0323,"Đi thử Toyota Vios rồi, mình thấy hộp số có lúc giật nhẹ; dùng lâu chắc hơi mệt.",negative
+cmt_0324,"Mình chưa đánh giá được Hyundai Accent, đang cần hỏi thêm khuyến mãi tháng này. #oto #reviewxe",neutral
+cmt_0325,"VinFast VF 8 không quá phô trương nhưng chi phí bảo dưỡng dễ chịu, đi phố rất hợp.",positive
+cmt_0326,"Sau một tuần dùng thử, Ford Everest bị điểm trừ là vô-lăng hơi nhẹ khi chạy nhanh, đặc biệt khi đỗ xe trong phố nhỏ. Bản mới chưa giải quyết triệt để điểm yếu cũ.",negative
+cmt_0327,"Đại lý báo Peugeot 3008 sắp có xe, mình muốn biết thêm về kích thước mâm lốp.",neutral
+cmt_0328,"Mình xem xe ở đại lý, Nissan Kicks chạy ổn, phanh tự tin, không bị hụt. So với Hyundai Tucson thì mình thích cảm giác lái hơn.",positive
+cmt_0329,"Mình đang so sánh Kia Seltos với Toyota Vios, chủ yếu quan tâm thông số tiêu hao trong đô thị! Đang phân vân nên hỏi thêm kinh nghiệm người dùng! #oto #reviewxe",neutral
+cmt_0330,VinFast VF 8 tiết kiệm xăng khá ổn.,positive
+cmt_0331,"Review nhanh: Mitsubishi Outlander bị điểm trừ là thiết kế đầu xe nhìn chưa cân đối, đặc biệt khi đi đường đèo cuối tuần. Bản mới chưa giải quyết triệt để điểm yếu cũ. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0332,"Mình đang so sánh VinFast VF 5 với Kia Seltos, chủ yếu quan tâm thông số tiêu hao trong đô thị. #oto #reviewxe",neutral
+cmt_0333,Đi thử Hyundai Accent xong thấy hộp số sang số êm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0334,Mazda CX-5 làm mình thất vọng ở chỗ vô-lăng hơi nhẹ khi chạy nhanh. Nếu hay chạy xa thì nên cân nhắc kỹ.,negative
+cmt_0335,"Theo cảm nhận cá nhân, Toyota Vios bản mới có camera và cảm biến hỗ trợ lái rất hữu ích. Ai mua xe lần đầu chắc sẽ dễ làm quen. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0336,Ford Ranger làm mình thất vọng ở chỗ treo sau dằn khi qua gờ. Đi thử xong mình hơi hụt hẫng.,negative
+cmt_0337,"Mitsubishi Outlander chạy ổn, hàng ghế sau rộng rãi! So với Ford Everest thì mình thích cảm giác lái hơn! Mình sẽ lái thử thêm lần nữa trước khi quyết!",positive
+cmt_0338,"Không biết mọi người thấy sao chứ Kia Carnival chạy ổn, mức tiêu hao nhiên liệu khá tiết kiệm! So với Kia Seltos thì mình thích cảm giác lái hơn!",positive
+cmt_0339,Hyundai Accent có ai dùng rồi cho xin thông tin về thời gian chờ nhận xe không? Cần so sánh thêm vài mẫu cùng tầm giá.,neutral
+cmt_0340,"Mình mới lái thử, Mazda 3 bản mới vẫn còn đi cao tốc vẫn bị bồng bềnh. Gia đình mình ngồi sau không thoải mái lắm.",negative
+cmt_0341,Honda CR-V làm mình bất ngờ vì hộp số sang số êm. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.,positive
+cmt_0342,Mình khen Toyota Vios ở điểm treo xử lý ổ gà mềm; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0343,"Mình đang so sánh Peugeot 3008 với Mazda CX-5, chủ yếu quan tâm kích thước mâm lốp.",neutral
+cmt_0344,"Đại lý báo Toyota Corolla Cross sắp có xe, mình muốn biết thêm về thời gian chờ nhận xe. Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0345,"Theo cảm nhận cá nhân, Suzuki XL7 bị điểm trừ là hộp số có lúc giật nhẹ, đặc biệt khi đỗ xe trong phố nhỏ. Đại lý báo thêm phụ kiện nên trải nghiệm không vui.",negative
+cmt_0346,"VinFast VF 8 không quá phô trương nhưng đèn pha sáng và tự động khá thông minh, đi phố rất hợp.",positive
+cmt_0347,"Mình đang so sánh Peugeot 3008 với VinFast VF 6, chủ yếu quan tâm màu xe có sẵn ở đại lý. Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0348,"Toyota Vios làm mình bất ngờ vì vô-lăng nhẹ, đi phố rất nhàn. Tầm giá này mình thấy rất đáng cân nhắc.",positive
+cmt_0349,"Mình xem xe ở đại lý, VinFast VF 6 bản mới có camera và cảm biến hỗ trợ lái rất hữu ích. Mình chạy thử xong có thiện cảm hơn hẳn.",positive
+cmt_0350,"Mình chưa đánh giá được Ford Ranger, đang cần hỏi thêm chi phí bảo dưỡng mốc 20.000 km. Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0351,Ghế sau Toyota Vios ngồi chưa thoải mái.,negative
+cmt_0352,"Sau một tuần dùng thử, Hyundai Accent đèn pha sáng và tự động khá thông minh, nhất là khi đi đường đèo cuối tuần. Tầm giá này mình thấy rất đáng cân nhắc.",positive
+cmt_0353,Mình chưa ưng VinFast VF 6 vì mức tiêu hao nhiên liệu cao hơn kỳ vọng. So với Ford Everest thì cảm giác kém thuyết phục hơn.,negative
+cmt_0354,Nội thất Honda CR-V chưa xứng tiền.,negative
+cmt_0355,"Nếu thường xuyên đi mưa lớn thì VinFast VF 5 hơi khó hợp, vì động cơ tăng tốc khá ì.",negative
+cmt_0356,Đi thử Ford Ranger xong thấy mức tiêu hao nhiên liệu khá tiết kiệm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0357,Mình khen VinFast VF 6 ở điểm thiết kế ngoại thất nhìn hiện đại; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0358,Nissan Kicks làm mình thất vọng ở chỗ đèn pha halogen hơi yếu. Gia đình mình ngồi sau không thoải mái lắm. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0359,cho mình hỏi Toyota Corolla Cross hiện thông số tiêu hao trong đô thị khoảng bao nhiêu? Mình cần thông tin thực tế hơn là brochure.,neutral
+cmt_0360,Đi thử Nissan Kicks xong thấy treo xử lý ổ gà mềm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0361,Mitsubishi Xpander nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: chi phí phụ tùng chưa dễ chịu!,negative
+cmt_0362,"Nói thật là giữa Hyundai Tucson và Nissan Kicks, mẫu nào hợp hơn nếu ưu tiên khả năng lắp ghế trẻ em?",neutral
+cmt_0363,"Đi thử Toyota Corolla Cross xong thấy vô-lăng nhẹ, đi phố rất nhàn; trước đó mình không kỳ vọng nhiều.",positive
+cmt_0364,Ford Everest làm mình thất vọng ở chỗ đèn pha halogen hơi yếu. Đi thử xong mình hơi hụt hẫng.,negative
+cmt_0365,"Mình chưa đánh giá được Hyundai Accent, đang cần hỏi thêm kích thước mâm lốp.",neutral
+cmt_0366,Lái thử Toyota Corolla Cross thấy hơi ì.,negative
+cmt_0367,"Nếu thường xuyên đi làm hằng ngày thì Hyundai Tucson hơi khó hợp, vì hộp số có lúc giật nhẹ. #oto #reviewxe",negative
+cmt_0368,"Mình xem xe ở đại lý, nếu chọn xe cho gia đình, Nissan Kicks là phương án sáng vì phanh tự tin, không bị hụt.",positive
+cmt_0369,Ford Ranger bản mới có thiết kế ngoại thất nhìn hiện đại. Bản mới cải thiện rõ so với đời trước.,positive
+cmt_0370,"Bạn nào có bảng thông số Kia Carnival bản mới, nhất là phần giá lăn bánh tại Hà Nội, gửi mình với.",neutral
+cmt_0371,"Mitsubishi Outlander không quá phô trương nhưng hộp số sang số êm, đi phố rất hợp.",positive
+cmt_0372,"Sau một tuần dùng thử, Honda CR-V bản mới vẫn còn phanh đầu hành trình chưa thật tự tin. Gia đình mình ngồi sau không thoải mái lắm.",negative
+cmt_0373,"Nếu thường xuyên đỗ xe trong phố nhỏ thì Kia Carnival hơi khó hợp, vì màn hình giải trí phản hồi chậm.",negative
+cmt_0374,Lái thử Nissan Kicks thấy êm.,positive
+cmt_0375,"Mình chưa đánh giá được Mazda CX-5, đang cần hỏi thêm lịch lái thử cuối tuần. Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0376,"VinFast VF 5 không quá phô trương nhưng cách âm tốt hơn mình nghĩ, đi phố rất hợp.",positive
+cmt_0377,Mitsubishi Xpander có ai dùng rồi cho xin thông tin về màu xe có sẵn ở đại lý không? Cần so sánh thêm vài mẫu cùng tầm giá.,neutral
+cmt_0378,"với mức giá hiện tại, Peugeot 3008 chưa ổn vì mức tiêu hao nhiên liệu cao hơn kỳ vọng.",negative
+cmt_0379,Peugeot 3008 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: treo sau dằn khi qua gờ.,negative
+cmt_0380,Hyundai Tucson bị cắt option nhiều quá.,negative
+cmt_0381,Mitsubishi Outlander làm mình thất vọng ở chỗ hàng ghế sau hơi đứng lưng. Tầm tiền này mình kỳ vọng nhiều hơn.,negative
+cmt_0382,"Ở góc nhìn người dùng gia đình, Toyota Corolla Cross chạy ổn, cách âm tốt hơn mình nghĩ. So với VinFast VF 6 thì mình thích cảm giác lái hơn.",positive
+cmt_0383,"nhà mình cần xe để đỗ xe trong phố nhỏ, Mitsubishi Outlander có phù hợp không? Bạn nào đã nhận xe rồi chia sẻ giúp nhé!",neutral
+cmt_0384,Honda City làm mình thất vọng ở chỗ hàng ghế sau hơi đứng lưng. Bản mới chưa giải quyết triệt để điểm yếu cũ. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0385,"Bạn mình vừa lấy xe, Peugeot 3008 bản mới vẫn còn phanh đầu hành trình chưa thật tự tin. Đại lý báo thêm phụ kiện nên trải nghiệm không vui.",negative
+cmt_0386,VinFast VF 8 làm mình thất vọng ở chỗ hàng ghế sau hơi đứng lưng! Tầm tiền này mình kỳ vọng nhiều hơn!,negative
+cmt_0387,Nội thất VinFast VF 6 chưa xứng tiền.,negative
+cmt_0388,"Đi thử Nissan Kicks xong thấy vô-lăng nhẹ, đi phố rất nhàn; trước đó mình không kỳ vọng nhiều.",positive
+cmt_0389,Mitsubishi Outlander ồn hơn mình tưởng.,negative
+cmt_0390,Mitsubishi Xpander bảo dưỡng mốc đầu thế nào?,neutral
+cmt_0391,Suzuki XL7 làm mình thất vọng ở chỗ đèn pha halogen hơi yếu. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0392,"Mình chưa đánh giá được Mitsubishi Outlander, đang cần hỏi thêm thời gian chờ nhận xe.",neutral
+cmt_0393,Bản nào của Honda City đáng mua?,neutral
+cmt_0394,Ford Ranger giá lăn bánh bao nhiêu?,neutral
+cmt_0395,"Sau một tuần dùng thử, giữa Honda CR-V và VinFast VF 6, mẫu nào hợp hơn nếu ưu tiên bản tiêu chuẩn và bản cao cấp?",neutral
+cmt_0396,Suzuki XL7 làm mình thất vọng ở chỗ nội thất nhiều nhựa cứng. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0397,"Đại lý báo Honda CR-V sắp có xe, mình muốn biết thêm về khoảng sáng gầm. Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0398,Ford Ranger có mấy màu vậy?,neutral
+cmt_0399,Nội thất Suzuki XL7 chưa xứng tiền.,negative
+cmt_0400,Toyota Vios nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: màn hình giải trí phản hồi chậm!,negative
+cmt_0401,Hyundai Tucson làm mình thất vọng ở chỗ mức tiêu hao nhiên liệu cao hơn kỳ vọng. Đại lý báo thêm phụ kiện nên trải nghiệm không vui.,negative
+cmt_0402,"Nếu thường xuyên chạy đường hỗn hợp thì Mazda CX-5 hơi khó hợp, vì đi cao tốc vẫn bị bồng bềnh. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0403,"Đi thử Nissan Kicks rồi, mình thấy hàng ghế sau hơi đứng lưng; dùng lâu chắc hơi mệt.",negative
+cmt_0404,"Mình khen Kia Carnival ở điểm vô-lăng nhẹ, đi phố rất nhàn; dùng hằng ngày thấy khá dễ chịu. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0405,Suzuki XL7 đi phố thích thật.,positive
+cmt_0406,Mình chưa ưng Suzuki XL7 vì camera lùi mờ vào buổi tối. So với Honda City thì cảm giác kém thuyết phục hơn. #oto #reviewxe,negative
+cmt_0407,"Sau một tuần dùng thử, Peugeot 3008 bản mới vẫn còn camera lùi mờ vào buổi tối. Đi thử xong mình hơi hụt hẫng.",negative
+cmt_0408,"Review nhanh: với mức giá hiện tại, Hyundai Accent chưa ổn vì màn hình giải trí phản hồi chậm!",negative
+cmt_0409,"Sau một tuần dùng thử, nếu chọn xe cho gia đình, Kia Carnival là phương án sáng vì động cơ phản hồi mượt.",positive
+cmt_0410,Mình chưa ưng Mitsubishi Outlander vì động cơ tăng tốc khá ì. So với Toyota Vios thì cảm giác kém thuyết phục hơn. #oto #reviewxe,negative
+cmt_0411,Honda CR-V làm mình bất ngờ vì thiết kế ngoại thất nhìn hiện đại. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy. Mình sẽ lái thử thêm lần nữa trước khi quyết.,positive
+cmt_0412,"Đại lý báo Ford Everest sắp có xe, mình muốn biết thêm về gói hỗ trợ trả góp. Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0413,"Mình xem xe ở đại lý, nếu chọn xe cho gia đình, Mitsubishi Xpander là phương án sáng vì cách âm tốt hơn mình nghĩ. #oto #reviewxe",positive
+cmt_0414,"Mình đang so sánh VinFast VF 6 với Ford Everest, chủ yếu quan tâm khả năng lắp ghế trẻ em.",neutral
+cmt_0415,Mình khen Mitsubishi Xpander ở điểm màn hình giải trí dễ dùng; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0416,Mình chưa ưng Mitsubishi Xpander vì đi cao tốc vẫn bị bồng bềnh. So với Ford Everest thì cảm giác kém thuyết phục hơn.,negative
+cmt_0417,"Đại lý báo Kia Seltos sắp có xe, mình muốn biết thêm về gói hỗ trợ trả góp. Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0418,"Review nhanh: VinFast VF 5 bị điểm trừ là vô-lăng hơi nhẹ khi chạy nhanh, đặc biệt khi đi làm hằng ngày. Nếu hay chạy xa thì nên cân nhắc kỹ.",negative
+cmt_0419,Đi thử Ford Everest xong thấy mức tiêu hao nhiên liệu khá tiết kiệm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0420,Mình khen Mazda 3 ở điểm treo xử lý ổ gà mềm; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0421,"VinFast VF 5 không quá phô trương nhưng hộp số sang số êm, đi phố rất hợp.",positive
+cmt_0422,"Bạn mình vừa lấy xe, giữa Mitsubishi Outlander và Nissan Kicks, mẫu nào hợp hơn nếu ưu tiên màu xe có sẵn ở đại lý? Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0423,"Mình mới lái thử, nhà mình cần xe để chạy đường hỗn hợp, Toyota Vios có phù hợp không?",neutral
+cmt_0424,"Không biết mọi người thấy sao chứ nhà mình cần xe để di chuyển trong nội đô giờ cao điểm, Kia Carnival có phù hợp không? Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0425,"Nói thật là Suzuki XL7 bị điểm trừ là camera lùi mờ vào buổi tối, đặc biệt khi đỗ xe trong phố nhỏ. So với quảng cáo thì cảm giác thực tế chưa thuyết phục. #oto #reviewxe",negative
+cmt_0426,Mình chưa ưng VinFast VF 6 vì cách âm gầm còn ồn. So với Mazda CX-5 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0427,Honda City làm mình thất vọng ở chỗ phanh đầu hành trình chưa thật tự tin. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0428,"Đi thử Kia Seltos rồi, mình thấy vô-lăng hơi nhẹ khi chạy nhanh; dùng lâu chắc hơi mệt. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0429,Honda City bị cắt option nhiều quá.,negative
+cmt_0430,"giữa Honda CR-V và Mitsubishi Xpander, mẫu nào hợp hơn nếu ưu tiên bản tiêu chuẩn và bản cao cấp? Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0431,"Đại lý báo VinFast VF 6 sắp có xe, mình muốn biết thêm về thông số tiêu hao trong đô thị.",neutral
+cmt_0432,Mình khen Hyundai Accent ở điểm hàng ghế sau rộng rãi; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0433,Hyundai Tucson có ai dùng rồi cho xin thông tin về khả năng lắp ghế trẻ em không?,neutral
+cmt_0434,"Đại lý báo Peugeot 3008 sắp có xe, mình muốn biết thêm về khuyến mãi tháng này.",neutral
+cmt_0435,VinFast VF 8 có ai dùng rồi cho xin thông tin về thông số tiêu hao trong đô thị không? Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật. #oto #reviewxe,neutral
+cmt_0436,"Mình mới lái thử, với mức giá hiện tại, Mazda 3 chưa ổn vì thiết kế đầu xe nhìn chưa cân đối.",negative
+cmt_0437,"Bạn mình vừa lấy xe, cho mình hỏi Hyundai Tucson hiện màu xe có sẵn ở đại lý khoảng bao nhiêu? Nếu có bảng chi phí chi tiết thì càng tốt!",neutral
+cmt_0438,"Mazda CX-5 không quá phô trương nhưng mức tiêu hao nhiên liệu khá tiết kiệm, đi phố rất hợp.",positive
+cmt_0439,"Bạn nào có bảng thông số Kia Seltos bản mới, nhất là phần thông số tiêu hao trong đô thị, gửi mình với.",neutral
+cmt_0440,"Nếu thường xuyên đi làm hằng ngày thì Suzuki XL7 hơi khó hợp, vì thiết kế đầu xe nhìn chưa cân đối. Mình sẽ lái thử thêm lần nữa trước khi quyết. #oto #reviewxe",negative
+cmt_0441,"Bạn nào có bảng thông số Toyota Corolla Cross bản mới, nhất là phần dung tích cốp, gửi mình với.",neutral
+cmt_0442,"Nếu thường xuyên đi đường đèo cuối tuần thì Peugeot 3008 hơi khó hợp, vì thiết kế đầu xe nhìn chưa cân đối. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0443,VinFast VF 8 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: camera lùi mờ vào buổi tối.,negative
+cmt_0444,Mình chưa ưng Ford Ranger vì nội thất nhiều nhựa cứng. So với Honda City thì cảm giác kém thuyết phục hơn.,negative
+cmt_0445,Đi thử Suzuki XL7 xong thấy hàng ghế sau rộng rãi; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0446,Không biết mọi người thấy sao chứ cho mình hỏi Mazda 3 hiện màu xe có sẵn ở đại lý khoảng bao nhiêu? Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.,neutral
+cmt_0447,"Ở góc nhìn người dùng gia đình, Hyundai Tucson bản mới có màn hình giải trí dễ dùng. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.",positive
+cmt_0448,"Mình đang so sánh Honda CR-V với Honda City, chủ yếu quan tâm màu xe có sẵn ở đại lý!",neutral
+cmt_0449,"Đi thử Ford Everest rồi, mình thấy hộp số có lúc giật nhẹ; dùng lâu chắc hơi mệt!",negative
+cmt_0450,Option trên VinFast VF 5 vừa đủ dùng.,positive
+cmt_0451,Đi thử Toyota Vios xong thấy chi phí bảo dưỡng dễ chịu; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0452,VinFast VF 5 tiết kiệm xăng khá ổn.,positive
+cmt_0453,"Mình chưa đánh giá được Kia Carnival, đang cần hỏi thêm dung tích cốp. #oto #reviewxe",neutral
+cmt_0454,Option trên Mitsubishi Xpander vừa đủ dùng.,positive
+cmt_0455,Mitsubishi Outlander làm mình bất ngờ vì camera và cảm biến hỗ trợ lái rất hữu ích. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.,positive
+cmt_0456,VinFast VF 6 ồn hơn mình tưởng.,negative
+cmt_0457,Mình khen Nissan Kicks ở điểm động cơ phản hồi mượt; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0458,"Mình đang so sánh Nissan Kicks với VinFast VF 6, chủ yếu quan tâm khả năng lắp ghế trẻ em.",neutral
+cmt_0459,"Mình mới lái thử, nếu chọn xe cho gia đình, VinFast VF 8 là phương án sáng vì treo xử lý ổ gà mềm.",positive
+cmt_0460,Khoang xe Ford Ranger rộng hơn mình nghĩ.,positive
+cmt_0461,VinFast VF 6 tiết kiệm xăng khá ổn.,positive
+cmt_0462,"Mình xem xe ở đại lý, với mức giá hiện tại, Mazda 3 chưa ổn vì camera lùi mờ vào buổi tối. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0463,"Review nhanh: Hyundai Tucson nội thất hoàn thiện chắc tay, nhất là khi đi làm hằng ngày! Mình chạy thử xong có thiện cảm hơn hẳn!",positive
+cmt_0464,"Bạn mình vừa lấy xe, Hyundai Tucson chạy ổn, mức tiêu hao nhiên liệu khá tiết kiệm. So với Nissan Kicks thì mình thích cảm giác lái hơn.",positive
+cmt_0465,Mitsubishi Outlander làm mình thất vọng ở chỗ treo sau dằn khi qua gờ. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0466,"Đi thử Mazda CX-5 rồi, mình thấy vô-lăng hơi nhẹ khi chạy nhanh; dùng lâu chắc hơi mệt.",negative
+cmt_0467,Kia Carnival nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: đi cao tốc vẫn bị bồng bềnh.,negative
+cmt_0468,"Nếu thường xuyên đưa đón con đi học thì Mazda 3 hơi khó hợp, vì cách âm gầm còn ồn.",negative
+cmt_0469,"Hyundai Tucson không quá phô trương nhưng camera và cảm biến hỗ trợ lái rất hữu ích, đi phố rất hợp.",positive
+cmt_0470,"Theo cảm nhận cá nhân, Nissan Kicks chạy ổn, thiết kế ngoại thất nhìn hiện đại. So với Honda City thì mình thích cảm giác lái hơn.",positive
+cmt_0471,"Theo cảm nhận cá nhân, Suzuki XL7 bản mới vẫn còn thiết kế đầu xe nhìn chưa cân đối. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.",negative
+cmt_0472,"Ở góc nhìn người dùng gia đình, Mitsubishi Xpander bản mới có cách âm tốt hơn mình nghĩ. Tầm giá này mình thấy rất đáng cân nhắc.",positive
+cmt_0473,Nội thất Kia Carnival chưa xứng tiền.,negative
+cmt_0474,"VinFast VF 5 không quá phô trương nhưng thiết kế ngoại thất nhìn hiện đại, đi phố rất hợp.",positive
+cmt_0475,"Đi thử VinFast VF 8 xong thấy vô-lăng nhẹ, đi phố rất nhàn; trước đó mình không kỳ vọng nhiều.",positive
+cmt_0476,"Đại lý báo VinFast VF 6 sắp có xe, mình muốn biết thêm về khả năng lắp ghế trẻ em.",neutral
+cmt_0477,"Nếu thường xuyên chạy dịch vụ gia đình thì VinFast VF 6 hơi khó hợp, vì đi cao tốc vẫn bị bồng bềnh.",negative
+cmt_0478,"Đi thử Ford Ranger rồi, mình thấy thiết kế đầu xe nhìn chưa cân đối; dùng lâu chắc hơi mệt.",negative
+cmt_0479,Honda City bản mới vẫn còn thiết kế đầu xe nhìn chưa cân đối. Đi thử xong mình hơi hụt hẫng. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0480,"Sau một tuần dùng thử, Kia Carnival chạy ổn, động cơ phản hồi mượt. So với Hyundai Tucson thì mình thích cảm giác lái hơn.",positive
+cmt_0481,"Nếu thường xuyên di chuyển trong nội đô giờ cao điểm thì Mazda CX-5 hơi khó hợp, vì đèn pha halogen hơi yếu.",negative
+cmt_0482,Đi thử Hyundai Tucson xong thấy hộp số sang số êm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0483,"Sau một tuần dùng thử, VinFast VF 5 cách âm tốt hơn mình nghĩ, nhất là khi đỗ xe trong phố nhỏ. Ai mua xe lần đầu chắc sẽ dễ làm quen.",positive
+cmt_0484,Nissan Kicks làm mình thất vọng ở chỗ treo sau dằn khi qua gờ. Đi thử xong mình hơi hụt hẫng. #oto #reviewxe,negative
+cmt_0485,Mình chưa ưng Toyota Corolla Cross vì đèn pha halogen hơi yếu. So với Nissan Kicks thì cảm giác kém thuyết phục hơn.,negative
+cmt_0486,Kia Carnival đi phố thích thật.,positive
+cmt_0487,Honda City nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: đi cao tốc vẫn bị bồng bềnh.,negative
+cmt_0488,"Mình chưa đánh giá được Suzuki XL7, đang cần hỏi thêm màu xe có sẵn ở đại lý! Nếu có bảng chi phí chi tiết thì càng tốt! #oto #reviewxe",neutral
+cmt_0489,"Đại lý báo Hyundai Accent sắp có xe, mình muốn biết thêm về khuyến mãi tháng này. Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0490,"Mình mới lái thử, cho mình hỏi Toyota Vios hiện thông số tiêu hao trong đô thị khoảng bao nhiêu?",neutral
+cmt_0491,"Sau một tuần dùng thử, Honda CR-V chạy ổn, thiết kế ngoại thất nhìn hiện đại! So với Honda City thì mình thích cảm giác lái hơn!",positive
+cmt_0492,"Ở góc nhìn người dùng gia đình, cho mình hỏi Mitsubishi Outlander hiện khuyến mãi tháng này khoảng bao nhiêu?",neutral
+cmt_0493,Toyota Vios có mấy màu vậy?,neutral
+cmt_0494,"Sau một tuần dùng thử, Kia Seltos bản mới có động cơ phản hồi mượt. Mình chạy thử xong có thiện cảm hơn hẳn.",positive
+cmt_0495,"Không biết mọi người thấy sao chứ nhà mình cần xe để di chuyển trong nội đô giờ cao điểm, Ford Everest có phù hợp không?",neutral
+cmt_0496,Mình chưa ưng VinFast VF 6 vì đèn pha halogen hơi yếu. So với Nissan Kicks thì cảm giác kém thuyết phục hơn. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0497,"Mình xem xe ở đại lý, nhà mình cần xe để chạy dịch vụ gia đình, Hyundai Accent có phù hợp không?",neutral
+cmt_0498,Mình chưa ưng Mitsubishi Xpander vì mức tiêu hao nhiên liệu cao hơn kỳ vọng. So với Suzuki XL7 thì cảm giác kém thuyết phục hơn. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0499,"Sau một tuần dùng thử, với mức giá hiện tại, Kia Carnival chưa ổn vì treo sau dằn khi qua gờ.",negative
+cmt_0500,"Bạn mình vừa lấy xe, Suzuki XL7 bản mới có vô-lăng nhẹ, đi phố rất nhàn. Gia đình mình ngồi thử đều khá hài lòng.",positive
+cmt_0501,"Sau một tuần dùng thử, giữa Mazda 3 và Mazda CX-5, mẫu nào hợp hơn nếu ưu tiên màu xe có sẵn ở đại lý?",neutral
+cmt_0502,Mình chưa ưng Mazda CX-5 vì phanh đầu hành trình chưa thật tự tin. So với Suzuki XL7 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0503,"Mình chưa đánh giá được Mitsubishi Outlander, đang cần hỏi thêm lịch lái thử cuối tuần. Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0504,"Ở góc nhìn người dùng gia đình, Hyundai Accent chạy ổn, màn hình giải trí dễ dùng. So với Kia Seltos thì mình thích cảm giác lái hơn. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0505,"Review nhanh: giữa Nissan Kicks và Honda City, mẫu nào hợp hơn nếu ưu tiên chi phí bảo dưỡng mốc 20.000 km? Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0506,"Ở góc nhìn người dùng gia đình, nhà mình cần xe để chạy dịch vụ gia đình, Suzuki XL7 có phù hợp không? Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0507,"Không biết mọi người thấy sao chứ VinFast VF 6 bị điểm trừ là hộp số có lúc giật nhẹ, đặc biệt khi về quê dịp lễ. Nếu hay chạy xa thì nên cân nhắc kỹ.",negative
+cmt_0508,"Bạn nào có bảng thông số Ford Everest bản mới, nhất là phần chi phí bảo dưỡng mốc 20.000 km, gửi mình với.",neutral
+cmt_0509,VinFast VF 6 có xe lái thử không?,neutral
+cmt_0510,"Mình xem xe ở đại lý, giữa Hyundai Accent và Hyundai Tucson, mẫu nào hợp hơn nếu ưu tiên màu xe có sẵn ở đại lý? Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0511,"Mình xem xe ở đại lý, Mazda 3 bị điểm trừ là thiết kế đầu xe nhìn chưa cân đối, đặc biệt khi chạy đường hỗn hợp. Đại lý báo thêm phụ kiện nên trải nghiệm không vui.",negative
+cmt_0512,Ford Everest nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: hàng ghế sau hơi đứng lưng.,negative
+cmt_0513,"Nếu thường xuyên về quê dịp lễ thì VinFast VF 8 hơi khó hợp, vì hộp số có lúc giật nhẹ. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0514,Mitsubishi Xpander có ai dùng rồi cho xin thông tin về chính sách bảo hành pin không?,neutral
+cmt_0515,"Không biết mọi người thấy sao chứ nếu chọn xe cho gia đình, Mazda CX-5 là phương án sáng vì hộp số sang số êm.",positive
+cmt_0516,"Đại lý báo Honda CR-V sắp có xe, mình muốn biết thêm về kích thước mâm lốp. Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0517,"Bạn nào có bảng thông số Mazda CX-5 bản mới, nhất là phần phí bảo hiểm thân vỏ năm đầu, gửi mình với.",neutral
+cmt_0518,"Sau một tuần dùng thử, VinFast VF 8 chạy ổn, mức tiêu hao nhiên liệu khá tiết kiệm. So với Toyota Vios thì mình thích cảm giác lái hơn. #oto #reviewxe",positive
+cmt_0519,"Mình mới lái thử, giữa Mitsubishi Xpander và VinFast VF 6, mẫu nào hợp hơn nếu ưu tiên chính sách bảo hành pin?",neutral
+cmt_0520,Nissan Kicks làm mình bất ngờ vì màn hình giải trí dễ dùng. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.,positive
+cmt_0521,"Nói thật là VinFast VF 6 chạy ổn, màn hình giải trí dễ dùng. So với Kia Seltos thì mình thích cảm giác lái hơn.",positive
+cmt_0522,"Mitsubishi Outlander làm mình bất ngờ vì phanh tự tin, không bị hụt! Đại lý tư vấn cũng rõ ràng, không ép phụ kiện!",positive
+cmt_0523,Mình khen Honda City ở điểm đi cao tốc ổn định; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0524,"Ở góc nhìn người dùng gia đình, Honda CR-V bản mới vẫn còn thiết kế đầu xe nhìn chưa cân đối. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.",negative
+cmt_0525,"Review nhanh: Suzuki XL7 chạy ổn, vô-lăng nhẹ, đi phố rất nhàn. So với VinFast VF 6 thì mình thích cảm giác lái hơn.",positive
+cmt_0526,"Mình xem xe ở đại lý, Toyota Corolla Cross bản mới vẫn còn đi cao tốc vẫn bị bồng bềnh. Bản mới chưa giải quyết triệt để điểm yếu cũ.",negative
+cmt_0527,Mitsubishi Outlander giá lăn bánh bao nhiêu?,neutral
+cmt_0528,Đi thử Kia Seltos xong thấy thiết kế ngoại thất nhìn hiện đại; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0529,"Bạn mình vừa lấy xe, cho mình hỏi Suzuki XL7 hiện chính sách bảo hành pin khoảng bao nhiêu?",neutral
+cmt_0530,Ford Everest bản này đáng tiền.,positive
+cmt_0531,Mình khen Toyota Corolla Cross ở điểm động cơ phản hồi mượt; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0532,"Sau một tuần dùng thử, giữa Suzuki XL7 và Nissan Kicks, mẫu nào hợp hơn nếu ưu tiên gói hỗ trợ trả góp?",neutral
+cmt_0533,"Bạn nào có bảng thông số Mazda CX-5 bản mới, nhất là phần phí bảo hiểm thân vỏ năm đầu, gửi mình với. Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0534,"Không biết mọi người thấy sao chứ Honda CR-V bị điểm trừ là chi phí phụ tùng chưa dễ chịu, đặc biệt khi di chuyển trong nội đô giờ cao điểm. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.",negative
+cmt_0535,"Mình đang so sánh VinFast VF 6 với Nissan Kicks, chủ yếu quan tâm khả năng lắp ghế trẻ em. Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0536,"Bạn mình vừa lấy xe, Hyundai Tucson chạy ổn, mức tiêu hao nhiên liệu khá tiết kiệm. So với Mazda CX-5 thì mình thích cảm giác lái hơn.",positive
+cmt_0537,Lái thử Hyundai Tucson thấy êm.,positive
+cmt_0538,Mazda CX-5 bảo dưỡng mốc đầu thế nào?,neutral
+cmt_0539,"Ở góc nhìn người dùng gia đình, giữa Nissan Kicks và Mazda CX-5, mẫu nào hợp hơn nếu ưu tiên khuyến mãi tháng này? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0540,Hyundai Accent nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: camera lùi mờ vào buổi tối.,negative
+cmt_0541,"Review nhanh: với mức giá hiện tại, Mitsubishi Xpander chưa ổn vì động cơ tăng tốc khá ì. #oto #reviewxe",negative
+cmt_0542,Honda CR-V bảo dưỡng mốc đầu thế nào?,neutral
+cmt_0543,Option trên VinFast VF 6 vừa đủ dùng.,positive
+cmt_0544,"Mình đang so sánh Hyundai Tucson với VinFast VF 6, chủ yếu quan tâm bản tiêu chuẩn và bản cao cấp. Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0545,Hyundai Accent có ai dùng rồi cho xin thông tin về dung tích cốp không? Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.,neutral
+cmt_0546,Bản nào của Mazda CX-5 đáng mua?,neutral
+cmt_0547,VinFast VF 5 làm mình thất vọng ở chỗ mức tiêu hao nhiên liệu cao hơn kỳ vọng. Tầm tiền này mình kỳ vọng nhiều hơn.,negative
+cmt_0548,Honda CR-V tiết kiệm xăng khá ổn.,positive
+cmt_0549,"Bạn mình vừa lấy xe, giữa VinFast VF 8 và Suzuki XL7, mẫu nào hợp hơn nếu ưu tiên thông số tiêu hao trong đô thị?",neutral
+cmt_0550,"Mình đang so sánh VinFast VF 8 với Kia Seltos, chủ yếu quan tâm kích thước mâm lốp.",neutral
+cmt_0551,"Mình mới lái thử, Mitsubishi Outlander bản mới có thiết kế ngoại thất nhìn hiện đại. Ai mua xe lần đầu chắc sẽ dễ làm quen.",positive
+cmt_0552,VinFast VF 8 giá lăn bánh bao nhiêu?,neutral
+cmt_0553,"Sau một tuần dùng thử, Peugeot 3008 chạy ổn, động cơ phản hồi mượt. So với Mazda CX-5 thì mình thích cảm giác lái hơn. #oto #reviewxe",positive
+cmt_0554,"Ở góc nhìn người dùng gia đình, nhà mình cần xe để chạy đường hỗn hợp, Honda City có phù hợp không? Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật. #oto #reviewxe",neutral
+cmt_0555,"Nói thật là nếu chọn xe cho gia đình, Kia Seltos là phương án sáng vì cách âm tốt hơn mình nghĩ.",positive
+cmt_0556,"Bạn nào có bảng thông số Honda City bản mới, nhất là phần màu xe có sẵn ở đại lý, gửi mình với! Bạn nào đã nhận xe rồi chia sẻ giúp nhé!",neutral
+cmt_0557,"Bạn mình vừa lấy xe, giữa Ford Ranger và Hyundai Tucson, mẫu nào hợp hơn nếu ưu tiên chi phí bảo dưỡng mốc 20.000 km? Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0558,"Sau một tuần dùng thử, Suzuki XL7 bản mới vẫn còn màn hình giải trí phản hồi chậm. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.",negative
+cmt_0559,"Đại lý báo VinFast VF 6 sắp có xe, mình muốn biết thêm về màu xe có sẵn ở đại lý. Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0560,"Đại lý báo Toyota Vios sắp có xe, mình muốn biết thêm về thông số tiêu hao trong đô thị. Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0561,Ford Ranger nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: thiết kế đầu xe nhìn chưa cân đối.,negative
+cmt_0562,Mình chưa ưng VinFast VF 8 vì phanh đầu hành trình chưa thật tự tin. So với Honda City thì cảm giác kém thuyết phục hơn.,negative
+cmt_0563,Nissan Kicks có ai dùng rồi cho xin thông tin về giá lăn bánh tại Hà Nội không?,neutral
+cmt_0564,Mitsubishi Outlander làm mình thất vọng ở chỗ vô-lăng hơi nhẹ khi chạy nhanh. Đại lý báo thêm phụ kiện nên trải nghiệm không vui.,negative
+cmt_0565,Kia Carnival có mấy màu vậy?,neutral
+cmt_0566,"Mình đang so sánh Honda CR-V với Toyota Vios, chủ yếu quan tâm kích thước mâm lốp.",neutral
+cmt_0567,Honda CR-V làm mình bất ngờ vì hàng ghế sau rộng rãi. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.,positive
+cmt_0568,"Mình chưa đánh giá được Peugeot 3008, đang cần hỏi thêm khuyến mãi tháng này. Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0569,Mình khen Kia Seltos ở điểm cách âm tốt hơn mình nghĩ; dùng hằng ngày thấy khá dễ chịu. #oto #reviewxe,positive
+cmt_0570,"Mình đang so sánh Kia Carnival với Ford Everest, chủ yếu quan tâm gói hỗ trợ trả góp.",neutral
+cmt_0571,Khoang xe Kia Carnival rộng hơn mình nghĩ.,positive
+cmt_0572,Đi thử Peugeot 3008 xong thấy treo xử lý ổ gà mềm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0573,"Toyota Vios chạy ổn, mức tiêu hao nhiên liệu khá tiết kiệm. So với Kia Seltos thì mình thích cảm giác lái hơn.",positive
+cmt_0574,"Mình đang so sánh Nissan Kicks với Toyota Vios, chủ yếu quan tâm thời gian chờ nhận xe. Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0575,Nội thất Mitsubishi Xpander chưa xứng tiền.,negative
+cmt_0576,"Đi thử Kia Seltos rồi, mình thấy đi cao tốc vẫn bị bồng bềnh; dùng lâu chắc hơi mệt. Mình sẽ lái thử thêm lần nữa trước khi quyết. #oto #reviewxe",negative
+cmt_0577,"Bạn mình vừa lấy xe, Kia Carnival bản mới có vô-lăng nhẹ, đi phố rất nhàn. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.",positive
+cmt_0578,"Đại lý báo Suzuki XL7 sắp có xe, mình muốn biết thêm về chính sách bảo hành pin.",neutral
+cmt_0579,"Theo cảm nhận cá nhân, với mức giá hiện tại, Kia Seltos chưa ổn vì cách âm gầm còn ồn.",negative
+cmt_0580,Nói thật là Ford Ranger bản mới vẫn còn vô-lăng hơi nhẹ khi chạy nhanh. Đi thử xong mình hơi hụt hẫng.,negative
+cmt_0581,"Bạn mình vừa lấy xe, giữa VinFast VF 6 và Mitsubishi Xpander, mẫu nào hợp hơn nếu ưu tiên dung tích cốp? Mình đang tham khảo thêm trước khi đặt cọc. #oto #reviewxe",neutral
+cmt_0582,Nói thật là VinFast VF 6 bản mới vẫn còn vô-lăng hơi nhẹ khi chạy nhanh. So với quảng cáo thì cảm giác thực tế chưa thuyết phục.,negative
+cmt_0583,"Review nhanh: nhà mình cần xe để đỗ xe trong phố nhỏ, Honda CR-V có phù hợp không? Đang phân vân nên hỏi thêm kinh nghiệm người dùng. #oto #reviewxe",neutral
+cmt_0584,Peugeot 3008 có xe lái thử không?,neutral
+cmt_0585,"Đại lý báo Kia Seltos sắp có xe, mình muốn biết thêm về màu xe có sẵn ở đại lý.",neutral
+cmt_0586,Kia Carnival bản này đáng tiền.,positive
+cmt_0587,"Mình mới lái thử, nhà mình cần xe để chạy dịch vụ gia đình, Hyundai Tucson có phù hợp không?",neutral
+cmt_0588,Hyundai Accent nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: vô-lăng hơi nhẹ khi chạy nhanh.,negative
+cmt_0589,"Mitsubishi Outlander không quá phô trương nhưng động cơ phản hồi mượt, đi phố rất hợp.",positive
+cmt_0590,"Mình đang so sánh Ford Everest với Mitsubishi Xpander, chủ yếu quan tâm khoảng sáng gầm!",neutral
+cmt_0591,Mình khen Suzuki XL7 ở điểm đi cao tốc ổn định; dùng hằng ngày thấy khá dễ chịu. #oto #reviewxe,positive
+cmt_0592,Không biết mọi người thấy sao chứ VinFast VF 8 bản mới có mức tiêu hao nhiên liệu khá tiết kiệm. Bản mới cải thiện rõ so với đời trước. #oto #reviewxe,positive
+cmt_0593,"Theo cảm nhận cá nhân, nhà mình cần xe để leo hầm chung cư, Ford Ranger có phù hợp không? Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0594,"nhà mình cần xe để chạy dịch vụ gia đình, Ford Ranger có phù hợp không?",neutral
+cmt_0595,"Nếu thường xuyên chạy dịch vụ gia đình thì Nissan Kicks hơi khó hợp, vì hàng ghế sau hơi đứng lưng.",negative
+cmt_0596,Kia Carnival làm mình thất vọng ở chỗ camera lùi mờ vào buổi tối. So với quảng cáo thì cảm giác thực tế chưa thuyết phục.,negative
+cmt_0597,"Ford Everest không quá phô trương nhưng hàng ghế sau rộng rãi, đi phố rất hợp.",positive
+cmt_0598,Nói thật là Hyundai Accent bản mới vẫn còn đèn pha halogen hơi yếu. Nếu hay chạy xa thì nên cân nhắc kỹ.,negative
+cmt_0599,"Sau một tuần dùng thử, nhà mình cần xe để đưa đón con đi học, VinFast VF 5 có phù hợp không?",neutral
+cmt_0600,Kia Carnival làm mình bất ngờ vì đèn pha sáng và tự động khá thông minh! Ai mua xe lần đầu chắc sẽ dễ làm quen!,positive
+cmt_0601,"Mình mới lái thử, Honda City bản mới vẫn còn vô-lăng hơi nhẹ khi chạy nhanh. So với quảng cáo thì cảm giác thực tế chưa thuyết phục. #oto #reviewxe",negative
+cmt_0602,"Không biết mọi người thấy sao chứ Kia Carnival bản mới có chi phí bảo dưỡng dễ chịu. Đại lý tư vấn cũng rõ ràng, không ép phụ kiện.",positive
+cmt_0603,"Ford Everest không quá phô trương nhưng vô-lăng nhẹ, đi phố rất nhàn, đi phố rất hợp.",positive
+cmt_0604,"Review nhanh: nhà mình cần xe để chạy đường hỗn hợp, Peugeot 3008 có phù hợp không?",neutral
+cmt_0605,Khoang xe Hyundai Accent rộng hơn mình nghĩ.,positive
+cmt_0606,VinFast VF 6 đi phố thích thật.,positive
+cmt_0607,"Theo cảm nhận cá nhân, nếu chọn xe cho gia đình, Toyota Vios là phương án sáng vì thiết kế ngoại thất nhìn hiện đại.",positive
+cmt_0608,Suzuki XL7 làm mình thất vọng ở chỗ nội thất nhiều nhựa cứng. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.,negative
+cmt_0609,"Mình mới lái thử, Honda City chạy ổn, chi phí bảo dưỡng dễ chịu. So với Suzuki XL7 thì mình thích cảm giác lái hơn.",positive
+cmt_0610,Kia Seltos có ai dùng rồi cho xin thông tin về chính sách bảo hành pin không? Mình đang tham khảo thêm trước khi đặt cọc.,neutral
+cmt_0611,"nhà mình cần xe để đi làm hằng ngày, Ford Ranger có phù hợp không?",neutral
+cmt_0612,Ghế sau Mitsubishi Xpander ngồi chưa thoải mái.,negative
+cmt_0613,"Bạn nào có bảng thông số Ford Ranger bản mới, nhất là phần kích thước mâm lốp, gửi mình với. Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0614,Peugeot 3008 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: động cơ tăng tốc khá ì.,negative
+cmt_0615,"Nếu thường xuyên đi đường đèo cuối tuần thì Ford Ranger hơi khó hợp, vì treo sau dằn khi qua gờ.",negative
+cmt_0616,"Ở góc nhìn người dùng gia đình, nhà mình cần xe để đỗ xe trong phố nhỏ, VinFast VF 8 có phù hợp không? Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0617,"Ford Everest không quá phô trương nhưng nội thất hoàn thiện chắc tay, đi phố rất hợp.",positive
+cmt_0618,"Bạn mình vừa lấy xe, Toyota Vios bản mới có cách âm tốt hơn mình nghĩ. Mình chạy thử xong có thiện cảm hơn hẳn.",positive
+cmt_0619,"Mình xem xe ở đại lý, nếu chọn xe cho gia đình, Toyota Vios là phương án sáng vì hộp số sang số êm.",positive
+cmt_0620,"Mình mới lái thử, nếu chọn xe cho gia đình, Hyundai Accent là phương án sáng vì đèn pha sáng và tự động khá thông minh.",positive
+cmt_0621,"Đại lý báo Ford Ranger sắp có xe, mình muốn biết thêm về khuyến mãi tháng này.",neutral
+cmt_0622,"Ở góc nhìn người dùng gia đình, VinFast VF 6 bị điểm trừ là mức tiêu hao nhiên liệu cao hơn kỳ vọng, đặc biệt khi đỗ xe trong phố nhỏ. Đi thử xong mình hơi hụt hẫng.",negative
+cmt_0623,Suzuki XL7 làm mình bất ngờ vì cách âm tốt hơn mình nghĩ. Bản mới cải thiện rõ so với đời trước.,positive
+cmt_0624,Honda CR-V làm mình thất vọng ở chỗ hàng ghế sau hơi đứng lưng. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.,negative
+cmt_0625,"Bạn nào có bảng thông số Peugeot 3008 bản mới, nhất là phần kích thước mâm lốp, gửi mình với. Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0626,Lái thử VinFast VF 8 thấy êm.,positive
+cmt_0627,Mazda CX-5 làm mình thất vọng ở chỗ hộp số có lúc giật nhẹ. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0628,"Đại lý báo Mazda CX-5 sắp có xe, mình muốn biết thêm về khả năng lắp ghế trẻ em!",neutral
+cmt_0629,Mình khen Mitsubishi Xpander ở điểm nội thất hoàn thiện chắc tay; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0630,"Đi thử Suzuki XL7 xong thấy phanh tự tin, không bị hụt; trước đó mình không kỳ vọng nhiều.",positive
+cmt_0631,Ford Ranger bị cắt option nhiều quá.,negative
+cmt_0632,"Đi thử VinFast VF 6 rồi, mình thấy mức tiêu hao nhiên liệu cao hơn kỳ vọng; dùng lâu chắc hơi mệt.",negative
+cmt_0633,"Mình mới lái thử, giữa Kia Carnival và Toyota Vios, mẫu nào hợp hơn nếu ưu tiên khuyến mãi tháng này?",neutral
+cmt_0634,Kia Carnival làm mình thất vọng ở chỗ hàng ghế sau hơi đứng lưng. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.,negative
+cmt_0635,Đi thử VinFast VF 8 xong thấy hàng ghế sau rộng rãi; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0636,VinFast VF 6 bảo dưỡng mốc đầu thế nào?,neutral
+cmt_0637,"Review nhanh: Mitsubishi Xpander chạy ổn, nội thất hoàn thiện chắc tay. So với Mazda CX-5 thì mình thích cảm giác lái hơn.",positive
+cmt_0638,"Honda City không quá phô trương nhưng thiết kế ngoại thất nhìn hiện đại, đi phố rất hợp.",positive
+cmt_0639,Đi thử Nissan Kicks xong thấy động cơ phản hồi mượt; trước đó mình không kỳ vọng nhiều. #oto #reviewxe,positive
+cmt_0640,"Mình xem xe ở đại lý, Honda City bản mới có hàng ghế sau rộng rãi. Đại lý tư vấn cũng rõ ràng, không ép phụ kiện.",positive
+cmt_0641,Ford Everest làm mình thất vọng ở chỗ mức tiêu hao nhiên liệu cao hơn kỳ vọng. Đi thử xong mình hơi hụt hẫng.,negative
+cmt_0642,Ford Everest bị cắt option nhiều quá.,negative
+cmt_0643,"Review nhanh: Hyundai Accent bị điểm trừ là nội thất nhiều nhựa cứng, đặc biệt khi chở đủ 5 người lớn. Bản mới chưa giải quyết triệt để điểm yếu cũ. #oto #reviewxe",negative
+cmt_0644,"Mình đang so sánh Kia Seltos với Suzuki XL7, chủ yếu quan tâm lịch lái thử cuối tuần!",neutral
+cmt_0645,"Review nhanh: VinFast VF 8 chạy ổn, thiết kế ngoại thất nhìn hiện đại. So với Toyota Vios thì mình thích cảm giác lái hơn.",positive
+cmt_0646,"Mình mới lái thử, Toyota Corolla Cross chạy ổn, nội thất hoàn thiện chắc tay. So với Ford Everest thì mình thích cảm giác lái hơn.",positive
+cmt_0647,"Nếu thường xuyên chạy đường hỗn hợp thì Ford Ranger hơi khó hợp, vì hộp số có lúc giật nhẹ. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0648,Nói thật là Toyota Corolla Cross bản mới có camera và cảm biến hỗ trợ lái rất hữu ích. Gia đình mình ngồi thử đều khá hài lòng.,positive
+cmt_0649,"Mình xem xe ở đại lý, VinFast VF 5 động cơ phản hồi mượt, nhất là khi đi đường đèo cuối tuần. Đại lý tư vấn cũng rõ ràng, không ép phụ kiện.",positive
+cmt_0650,"Mình xem xe ở đại lý, với mức giá hiện tại, Peugeot 3008 chưa ổn vì đèn pha halogen hơi yếu.",negative
+cmt_0651,"Mình xem xe ở đại lý, Honda City chạy ổn, đi cao tốc ổn định. So với Hyundai Tucson thì mình thích cảm giác lái hơn.",positive
+cmt_0652,"Đi thử Ford Ranger rồi, mình thấy treo sau dằn khi qua gờ; dùng lâu chắc hơi mệt.",negative
+cmt_0653,Có ai đặt Mazda 3 chưa?,neutral
+cmt_0654,Mitsubishi Xpander có ai dùng rồi cho xin thông tin về khuyến mãi tháng này không?,neutral
+cmt_0655,"Không biết mọi người thấy sao chứ Ford Ranger bị điểm trừ là camera lùi mờ vào buổi tối, đặc biệt khi đi làm hằng ngày. Gia đình mình ngồi sau không thoải mái lắm.",negative
+cmt_0656,VinFast VF 5 đi phố thích thật.,positive
+cmt_0657,"Theo cảm nhận cá nhân, giữa Suzuki XL7 và Nissan Kicks, mẫu nào hợp hơn nếu ưu tiên màu xe có sẵn ở đại lý?",neutral
+cmt_0658,"VinFast VF 6 không quá phô trương nhưng nội thất hoàn thiện chắc tay, đi phố rất hợp.",positive
+cmt_0659,Mazda 3 đi phố thích thật.,positive
+cmt_0660,Đi thử Peugeot 3008 xong thấy nội thất hoàn thiện chắc tay; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0661,"Bạn mình vừa lấy xe, Peugeot 3008 màn hình giải trí dễ dùng, nhất là khi về quê dịp lễ. Đại lý tư vấn cũng rõ ràng, không ép phụ kiện.",positive
+cmt_0662,Mình chưa ưng Kia Carnival vì thiết kế đầu xe nhìn chưa cân đối. So với Suzuki XL7 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0663,Honda City nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: màn hình giải trí phản hồi chậm. #oto #reviewxe,negative
+cmt_0664,Nissan Kicks làm mình thất vọng ở chỗ đèn pha halogen hơi yếu. Bản mới chưa giải quyết triệt để điểm yếu cũ.,negative
+cmt_0665,Mình chưa ưng Ford Ranger vì nội thất nhiều nhựa cứng. So với Ford Everest thì cảm giác kém thuyết phục hơn.,negative
+cmt_0666,"Bạn mình vừa lấy xe, Toyota Corolla Cross bản mới có phanh tự tin, không bị hụt. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.",positive
+cmt_0667,"Bạn nào có bảng thông số Hyundai Accent bản mới, nhất là phần màu xe có sẵn ở đại lý, gửi mình với.",neutral
+cmt_0668,Lái thử Peugeot 3008 thấy êm.,positive
+cmt_0669,Kia Carnival có ai dùng rồi cho xin thông tin về màu xe có sẵn ở đại lý không? Nếu có bảng chi phí chi tiết thì càng tốt.,neutral
+cmt_0670,"Nếu thường xuyên chạy cao tốc khoảng 120 km thì Honda City hơi khó hợp, vì cách âm gầm còn ồn.",negative
+cmt_0671,Kia Seltos giá hơi cao.,negative
+cmt_0672,Nissan Kicks làm mình thất vọng ở chỗ hàng ghế sau hơi đứng lưng. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0673,Ghế sau Mazda 3 ngồi chưa thoải mái.,negative
+cmt_0674,"Sau một tuần dùng thử, Toyota Corolla Cross thiết kế ngoại thất nhìn hiện đại, nhất là khi đi mưa lớn! Gia đình mình ngồi thử đều khá hài lòng!",positive
+cmt_0675,"Ở góc nhìn người dùng gia đình, VinFast VF 8 bản mới vẫn còn cách âm gầm còn ồn. Bản mới chưa giải quyết triệt để điểm yếu cũ.",negative
+cmt_0676,"Mình chưa đánh giá được Toyota Vios, đang cần hỏi thêm kích thước mâm lốp.",neutral
+cmt_0677,"Nói thật là nhà mình cần xe để chạy cao tốc khoảng 120 km, Ford Ranger có phù hợp không? Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0678,"Ở góc nhìn người dùng gia đình, cho mình hỏi Peugeot 3008 hiện chi phí bảo dưỡng mốc 20.000 km khoảng bao nhiêu?",neutral
+cmt_0679,Mình chưa ưng Kia Carnival vì hộp số có lúc giật nhẹ. So với Mazda CX-5 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0680,"Mình mới lái thử, Hyundai Tucson chạy ổn, vô-lăng nhẹ, đi phố rất nhàn. So với Kia Seltos thì mình thích cảm giác lái hơn.",positive
+cmt_0681,Mình khen Ford Ranger ở điểm đèn pha sáng và tự động khá thông minh; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0682,"Ở góc nhìn người dùng gia đình, với mức giá hiện tại, VinFast VF 8 chưa ổn vì đi cao tốc vẫn bị bồng bềnh.",negative
+cmt_0683,Hyundai Accent bảo dưỡng mốc đầu thế nào?,neutral
+cmt_0684,Lái thử Hyundai Accent thấy êm.,positive
+cmt_0685,"Bạn nào có bảng thông số VinFast VF 6 bản mới, nhất là phần chi phí bảo dưỡng mốc 20.000 km, gửi mình với. Bạn nào đã nhận xe rồi chia sẻ giúp nhé.",neutral
+cmt_0686,"Nếu thường xuyên chạy cao tốc khoảng 120 km thì Ford Ranger hơi khó hợp, vì màn hình giải trí phản hồi chậm.",negative
+cmt_0687,VinFast VF 5 giá hơi cao.,negative
+cmt_0688,Kia Carnival nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: phanh đầu hành trình chưa thật tự tin.,negative
+cmt_0689,Mình chưa ưng Honda CR-V vì màn hình giải trí phản hồi chậm. So với Mazda CX-5 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0690,"Nếu thường xuyên đi làm hằng ngày thì Ford Ranger hơi khó hợp, vì mức tiêu hao nhiên liệu cao hơn kỳ vọng.",negative
+cmt_0691,"Mình chưa đánh giá được Nissan Kicks, đang cần hỏi thêm chi phí bảo dưỡng mốc 20.000 km.",neutral
+cmt_0692,Lái thử Honda City thấy hơi ì.,negative
+cmt_0693,Toyota Corolla Cross bảo dưỡng mốc đầu thế nào?,neutral
+cmt_0694,"Nếu thường xuyên đi đường đèo cuối tuần thì Peugeot 3008 hơi khó hợp, vì hàng ghế sau hơi đứng lưng. #oto #reviewxe",negative
+cmt_0695,VinFast VF 8 có mấy màu vậy?,neutral
+cmt_0696,"Mình đang so sánh Ford Everest với VinFast VF 6, chủ yếu quan tâm màu xe có sẵn ở đại lý.",neutral
+cmt_0697,Đi thử Kia Carnival xong thấy treo xử lý ổ gà mềm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0698,Có ai đặt Honda City chưa?,neutral
+cmt_0699,Hyundai Accent có xe lái thử không?,neutral
+cmt_0700,"Mình đang so sánh Toyota Corolla Cross với Ford Everest, chủ yếu quan tâm chi phí bảo dưỡng mốc 20.000 km.",neutral
+cmt_0701,Không biết mọi người thấy sao chứ Honda City bản mới vẫn còn chi phí phụ tùng chưa dễ chịu. Tầm tiền này mình kỳ vọng nhiều hơn.,negative
+cmt_0702,Mình chưa ưng Kia Seltos vì hàng ghế sau hơi đứng lưng. So với Honda City thì cảm giác kém thuyết phục hơn.,negative
+cmt_0703,Đi thử Hyundai Tucson xong thấy hàng ghế sau rộng rãi; trước đó mình không kỳ vọng nhiều. #oto #reviewxe,positive
+cmt_0704,"Bạn mình vừa lấy xe, cho mình hỏi Ford Everest hiện gói hỗ trợ trả góp khoảng bao nhiêu?",neutral
+cmt_0705,"Ở góc nhìn người dùng gia đình, Ford Ranger đèn pha sáng và tự động khá thông minh, nhất là khi đi đường đèo cuối tuần. Mình chạy thử xong có thiện cảm hơn hẳn.",positive
+cmt_0706,"Ở góc nhìn người dùng gia đình, nếu chọn xe cho gia đình, Peugeot 3008 là phương án sáng vì nội thất hoàn thiện chắc tay.",positive
+cmt_0707,"Bạn mình vừa lấy xe, nếu chọn xe cho gia đình, Honda CR-V là phương án sáng vì treo xử lý ổ gà mềm.",positive
+cmt_0708,Mình chưa ưng Hyundai Tucson vì đi cao tốc vẫn bị bồng bềnh. So với Nissan Kicks thì cảm giác kém thuyết phục hơn.,negative
+cmt_0709,"Mình chưa đánh giá được Suzuki XL7, đang cần hỏi thêm chính sách bảo hành pin. Bạn nào đã nhận xe rồi chia sẻ giúp nhé.",neutral
+cmt_0710,Toyota Corolla Cross làm mình thất vọng ở chỗ hộp số có lúc giật nhẹ. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0711,Kia Seltos bản mới vẫn còn mức tiêu hao nhiên liệu cao hơn kỳ vọng. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.,negative
+cmt_0712,"Nếu thường xuyên chạy đường hỗn hợp thì Hyundai Tucson hơi khó hợp, vì phanh đầu hành trình chưa thật tự tin.",negative
+cmt_0713,"Bạn mình vừa lấy xe, cho mình hỏi Honda CR-V hiện giá lăn bánh tại Hà Nội khoảng bao nhiêu? Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0714,"Theo cảm nhận cá nhân, giữa Kia Seltos và Toyota Vios, mẫu nào hợp hơn nếu ưu tiên gói hỗ trợ trả góp?",neutral
+cmt_0715,"Bạn mình vừa lấy xe, nếu chọn xe cho gia đình, Nissan Kicks là phương án sáng vì đèn pha sáng và tự động khá thông minh.",positive
+cmt_0716,Đi thử VinFast VF 6 xong thấy thiết kế ngoại thất nhìn hiện đại; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0717,"Nếu thường xuyên đưa đón con đi học thì Mitsubishi Outlander hơi khó hợp, vì đèn pha halogen hơi yếu.",negative
+cmt_0718,"Bạn mình vừa lấy xe, giữa Ford Ranger và Toyota Vios, mẫu nào hợp hơn nếu ưu tiên giá lăn bánh tại Hà Nội?",neutral
+cmt_0719,"Đi thử Ford Ranger rồi, mình thấy đèn pha halogen hơi yếu; dùng lâu chắc hơi mệt.",negative
+cmt_0720,"Không biết mọi người thấy sao chứ nếu chọn xe cho gia đình, Suzuki XL7 là phương án sáng vì hàng ghế sau rộng rãi.",positive
+cmt_0721,Mitsubishi Xpander bản này đáng tiền.,positive
+cmt_0722,"Bạn nào có bảng thông số Nissan Kicks bản mới, nhất là phần bản tiêu chuẩn và bản cao cấp, gửi mình với.",neutral
+cmt_0723,"Mình đang so sánh Hyundai Accent với Kia Seltos, chủ yếu quan tâm phí bảo hiểm thân vỏ năm đầu.",neutral
+cmt_0724,Khoang xe VinFast VF 5 rộng hơn mình nghĩ.,positive
+cmt_0725,"Mình xem xe ở đại lý, Toyota Vios bản mới có thiết kế ngoại thất nhìn hiện đại. Ai mua xe lần đầu chắc sẽ dễ làm quen. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0726,"Mình xem xe ở đại lý, cho mình hỏi Mitsubishi Xpander hiện gói hỗ trợ trả góp khoảng bao nhiêu? Cần so sánh thêm vài mẫu cùng tầm giá!",neutral
+cmt_0727,Mazda 3 làm mình bất ngờ vì cách âm tốt hơn mình nghĩ. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.,positive
+cmt_0728,"Mình mới lái thử, Peugeot 3008 bản mới có mức tiêu hao nhiên liệu khá tiết kiệm. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.",positive
+cmt_0729,"Nói thật là giữa Nissan Kicks và Mitsubishi Xpander, mẫu nào hợp hơn nếu ưu tiên thông số tiêu hao trong đô thị? Bạn nào đã nhận xe rồi chia sẻ giúp nhé.",neutral
+cmt_0730,"Đi thử Mitsubishi Xpander rồi, mình thấy hộp số có lúc giật nhẹ; dùng lâu chắc hơi mệt.",negative
+cmt_0731,"Theo cảm nhận cá nhân, cho mình hỏi Toyota Vios hiện khả năng lắp ghế trẻ em khoảng bao nhiêu? #oto #reviewxe",neutral
+cmt_0732,Toyota Corolla Cross có ai dùng rồi cho xin thông tin về khả năng lắp ghế trẻ em không? Cần so sánh thêm vài mẫu cùng tầm giá.,neutral
+cmt_0733,"Theo cảm nhận cá nhân, cho mình hỏi Suzuki XL7 hiện thông số tiêu hao trong đô thị khoảng bao nhiêu? Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0734,"Nếu thường xuyên chạy đường hỗn hợp thì Mitsubishi Outlander hơi khó hợp, vì nội thất nhiều nhựa cứng.",negative
+cmt_0735,"Nói thật là nếu chọn xe cho gia đình, Honda CR-V là phương án sáng vì nội thất hoàn thiện chắc tay.",positive
+cmt_0736,Mitsubishi Xpander làm mình bất ngờ vì cách âm tốt hơn mình nghĩ. Gia đình mình ngồi thử đều khá hài lòng.,positive
+cmt_0737,"Đại lý báo Nissan Kicks sắp có xe, mình muốn biết thêm về gói hỗ trợ trả góp.",neutral
+cmt_0738,VinFast VF 5 có xe lái thử không?,neutral
+cmt_0739,Mitsubishi Outlander có mấy màu vậy?,neutral
+cmt_0740,Đi thử Suzuki XL7 xong thấy đi cao tốc ổn định; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0741,Nói thật là Kia Seltos bản mới vẫn còn nội thất nhiều nhựa cứng! Gia đình mình ngồi sau không thoải mái lắm!,negative
+cmt_0742,Peugeot 3008 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: hộp số có lúc giật nhẹ. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0743,"Review nhanh: Hyundai Tucson chạy ổn, chi phí bảo dưỡng dễ chịu. So với Honda City thì mình thích cảm giác lái hơn.",positive
+cmt_0744,"Nếu thường xuyên di chuyển trong nội đô giờ cao điểm thì Ford Ranger hơi khó hợp, vì phanh đầu hành trình chưa thật tự tin. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0745,"Mình mới lái thử, Hyundai Tucson hàng ghế sau rộng rãi, nhất là khi di chuyển trong nội đô giờ cao điểm. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.",positive
+cmt_0746,"Sau một tuần dùng thử, Hyundai Tucson bản mới có đi cao tốc ổn định. Gia đình mình ngồi thử đều khá hài lòng.",positive
+cmt_0747,"Ở góc nhìn người dùng gia đình, cho mình hỏi VinFast VF 8 hiện giá lăn bánh tại Hà Nội khoảng bao nhiêu?",neutral
+cmt_0748,"Mình chưa đánh giá được Suzuki XL7, đang cần hỏi thêm chính sách bảo hành pin.",neutral
+cmt_0749,"Ở góc nhìn người dùng gia đình, cho mình hỏi VinFast VF 8 hiện lịch lái thử cuối tuần khoảng bao nhiêu? Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0750,"Không biết mọi người thấy sao chứ nếu chọn xe cho gia đình, Honda CR-V là phương án sáng vì cách âm tốt hơn mình nghĩ. #oto #reviewxe",positive
+cmt_0751,Đi thử Ford Ranger xong thấy hàng ghế sau rộng rãi; trước đó mình không kỳ vọng nhiều!,positive
+cmt_0752,"Review nhanh: Toyota Vios chạy ổn, treo xử lý ổ gà mềm. So với Mitsubishi Xpander thì mình thích cảm giác lái hơn.",positive
+cmt_0753,"Sau một tuần dùng thử, với mức giá hiện tại, Mazda CX-5 chưa ổn vì chi phí phụ tùng chưa dễ chịu.",negative
+cmt_0754,Đi thử Suzuki XL7 xong thấy mức tiêu hao nhiên liệu khá tiết kiệm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0755,Mình chưa ưng VinFast VF 6 vì màn hình giải trí phản hồi chậm. So với Nissan Kicks thì cảm giác kém thuyết phục hơn.,negative
+cmt_0756,Mitsubishi Outlander làm mình bất ngờ vì đi cao tốc ổn định! Ai mua xe lần đầu chắc sẽ dễ làm quen! Mình sẽ lái thử thêm lần nữa trước khi quyết!,positive
+cmt_0757,Hyundai Accent bị cắt option nhiều quá.,negative
+cmt_0758,Mình chưa ưng Kia Carnival vì cách âm gầm còn ồn. So với Hyundai Tucson thì cảm giác kém thuyết phục hơn.,negative
+cmt_0759,"Nói thật là Toyota Vios hàng ghế sau rộng rãi, nhất là khi đi làm hằng ngày. Gia đình mình ngồi thử đều khá hài lòng.",positive
+cmt_0760,"Đại lý báo Toyota Corolla Cross sắp có xe, mình muốn biết thêm về thời gian chờ nhận xe. Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0761,"Mình xem xe ở đại lý, VinFast VF 8 bị điểm trừ là mức tiêu hao nhiên liệu cao hơn kỳ vọng, đặc biệt khi đi mưa lớn. Nếu hay chạy xa thì nên cân nhắc kỹ.",negative
+cmt_0762,"Mình mới lái thử, cho mình hỏi Suzuki XL7 hiện chi phí bảo dưỡng mốc 20.000 km khoảng bao nhiêu?",neutral
+cmt_0763,Nissan Kicks có ai dùng rồi cho xin thông tin về khoảng sáng gầm không? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.,neutral
+cmt_0764,"Review nhanh: với mức giá hiện tại, Mazda CX-5 chưa ổn vì camera lùi mờ vào buổi tối.",negative
+cmt_0765,"Theo cảm nhận cá nhân, Kia Seltos bản mới vẫn còn treo sau dằn khi qua gờ. Tầm tiền này mình kỳ vọng nhiều hơn. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0766,"Không biết mọi người thấy sao chứ nếu chọn xe cho gia đình, Toyota Vios là phương án sáng vì đèn pha sáng và tự động khá thông minh. #oto #reviewxe",positive
+cmt_0767,"nhà mình cần xe để đưa đón con đi học, VinFast VF 8 có phù hợp không? Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0768,Có ai đặt Hyundai Tucson chưa?,neutral
+cmt_0769,"Ở góc nhìn người dùng gia đình, nhà mình cần xe để về quê dịp lễ, Ford Ranger có phù hợp không? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0770,Ford Everest giá hơi cao.,negative
+cmt_0771,Mitsubishi Xpander nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: treo sau dằn khi qua gờ!,negative
+cmt_0772,Đi thử Honda City xong thấy treo xử lý ổ gà mềm; trước đó mình không kỳ vọng nhiều!,positive
+cmt_0773,"Mình xem xe ở đại lý, VinFast VF 5 bản mới vẫn còn chi phí phụ tùng chưa dễ chịu. Bản mới chưa giải quyết triệt để điểm yếu cũ.",negative
+cmt_0774,"Mình mới lái thử, giữa Mitsubishi Xpander và Kia Seltos, mẫu nào hợp hơn nếu ưu tiên phí bảo hiểm thân vỏ năm đầu?",neutral
+cmt_0775,VinFast VF 6 bị cắt option nhiều quá.,negative
+cmt_0776,Ghế sau Peugeot 3008 ngồi chưa thoải mái.,negative
+cmt_0777,Option trên Peugeot 3008 vừa đủ dùng.,positive
+cmt_0778,Mazda CX-5 làm mình bất ngờ vì camera và cảm biến hỗ trợ lái rất hữu ích. Cảm giác sử dụng thực tế tốt hơn thông số trên giấy.,positive
+cmt_0779,"Không biết mọi người thấy sao chứ nếu chọn xe cho gia đình, Toyota Corolla Cross là phương án sáng vì treo xử lý ổ gà mềm.",positive
+cmt_0780,"Ở góc nhìn người dùng gia đình, nếu chọn xe cho gia đình, Kia Seltos là phương án sáng vì chi phí bảo dưỡng dễ chịu.",positive
+cmt_0781,Đi thử Hyundai Accent xong thấy đi cao tốc ổn định; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0782,"Đi thử VinFast VF 6 rồi, mình thấy hộp số có lúc giật nhẹ; dùng lâu chắc hơi mệt.",negative
+cmt_0783,"Mình mới lái thử, VinFast VF 6 bản mới vẫn còn mức tiêu hao nhiên liệu cao hơn kỳ vọng. Tầm tiền này mình kỳ vọng nhiều hơn.",negative
+cmt_0784,Mình khen Peugeot 3008 ở điểm chi phí bảo dưỡng dễ chịu; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0785,Honda City bảo dưỡng mốc đầu thế nào?,neutral
+cmt_0786,Mình chưa ưng Hyundai Accent vì vô-lăng hơi nhẹ khi chạy nhanh. So với VinFast VF 6 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0787,"Sau một tuần dùng thử, Suzuki XL7 bản mới vẫn còn động cơ tăng tốc khá ì. Gia đình mình ngồi sau không thoải mái lắm.",negative
+cmt_0788,"Theo cảm nhận cá nhân, cho mình hỏi Mazda CX-5 hiện khoảng sáng gầm khoảng bao nhiêu? Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0789,"Mình mới lái thử, cho mình hỏi Nissan Kicks hiện dung tích cốp khoảng bao nhiêu?",neutral
+cmt_0790,"Mình xem xe ở đại lý, Toyota Vios bản mới có nội thất hoàn thiện chắc tay. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.",positive
+cmt_0791,"Bạn nào có bảng thông số Hyundai Tucson bản mới, nhất là phần phí bảo hiểm thân vỏ năm đầu, gửi mình với.",neutral
+cmt_0792,Đi thử Hyundai Tucson xong thấy động cơ phản hồi mượt; trước đó mình không kỳ vọng nhiều. Mình sẽ lái thử thêm lần nữa trước khi quyết.,positive
+cmt_0793,"Không biết mọi người thấy sao chứ nhà mình cần xe để chạy đường hỗn hợp, Honda City có phù hợp không? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0794,"Bạn nào có bảng thông số VinFast VF 8 bản mới, nhất là phần gói hỗ trợ trả góp, gửi mình với.",neutral
+cmt_0795,"Mitsubishi Xpander bị điểm trừ là phanh đầu hành trình chưa thật tự tin, đặc biệt khi leo hầm chung cư. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.",negative
+cmt_0796,Không biết mọi người thấy sao chứ Mazda 3 bản mới vẫn còn đi cao tốc vẫn bị bồng bềnh. Đại lý báo thêm phụ kiện nên trải nghiệm không vui. #oto #reviewxe,negative
+cmt_0797,Mình chưa ưng Mitsubishi Outlander vì hàng ghế sau hơi đứng lưng. So với Mitsubishi Xpander thì cảm giác kém thuyết phục hơn.,negative
+cmt_0798,Mình khen Kia Carnival ở điểm camera và cảm biến hỗ trợ lái rất hữu ích; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0799,"Sau một tuần dùng thử, nhà mình cần xe để chạy đường hỗn hợp, VinFast VF 5 có phù hợp không? Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0800,Mình khen Mazda CX-5 ở điểm treo xử lý ổ gà mềm; dùng hằng ngày thấy khá dễ chịu.,positive
+cmt_0801,Mình chưa ưng Hyundai Tucson vì cách âm gầm còn ồn! So với Kia Seltos thì cảm giác kém thuyết phục hơn!,negative
+cmt_0802,"Bạn nào có bảng thông số Peugeot 3008 bản mới, nhất là phần chi phí bảo dưỡng mốc 20.000 km, gửi mình với. Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0803,Nói thật là cho mình hỏi Ford Everest hiện khuyến mãi tháng này khoảng bao nhiêu?,neutral
+cmt_0804,Mitsubishi Xpander bị cắt option nhiều quá.,negative
+cmt_0805,"Nói thật là VinFast VF 6 bị điểm trừ là màn hình giải trí phản hồi chậm, đặc biệt khi đi mưa lớn! Đại lý báo thêm phụ kiện nên trải nghiệm không vui!",negative
+cmt_0806,Suzuki XL7 giá hơi cao.,negative
+cmt_0807,Ford Everest nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: nội thất nhiều nhựa cứng.,negative
+cmt_0808,"Mình đang so sánh Honda CR-V với Nissan Kicks, chủ yếu quan tâm thông số tiêu hao trong đô thị.",neutral
+cmt_0809,"Theo cảm nhận cá nhân, Honda CR-V chi phí bảo dưỡng dễ chịu, nhất là khi đưa đón con đi học. Gia đình mình ngồi thử đều khá hài lòng.",positive
+cmt_0810,Hyundai Tucson nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: phanh đầu hành trình chưa thật tự tin.,negative
+cmt_0811,"Mình mới lái thử, Mitsubishi Xpander bản mới vẫn còn vô-lăng hơi nhẹ khi chạy nhanh. Nếu hay chạy xa thì nên cân nhắc kỹ. #oto #reviewxe",negative
+cmt_0812,Mazda 3 làm mình thất vọng ở chỗ camera lùi mờ vào buổi tối. So với quảng cáo thì cảm giác thực tế chưa thuyết phục.,negative
+cmt_0813,Nissan Kicks bị cắt option nhiều quá.,negative
+cmt_0814,Nissan Kicks làm mình bất ngờ vì treo xử lý ổ gà mềm. Mình chạy thử xong có thiện cảm hơn hẳn.,positive
+cmt_0815,"Ở góc nhìn người dùng gia đình, với mức giá hiện tại, Honda City chưa ổn vì cách âm gầm còn ồn.",negative
+cmt_0816,"Mình xem xe ở đại lý, Hyundai Accent bị điểm trừ là đèn pha halogen hơi yếu, đặc biệt khi đưa đón con đi học. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.",negative
+cmt_0817,Mazda CX-5 đi phố thích thật.,positive
+cmt_0818,"Mình đang so sánh VinFast VF 8 với Nissan Kicks, chủ yếu quan tâm kích thước mâm lốp. Bạn nào đã nhận xe rồi chia sẻ giúp nhé.",neutral
+cmt_0819,VinFast VF 6 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: hộp số có lúc giật nhẹ!,negative
+cmt_0820,"Mình khen Nissan Kicks ở điểm phanh tự tin, không bị hụt; dùng hằng ngày thấy khá dễ chịu.",positive
+cmt_0821,"Mình mới lái thử, nhà mình cần xe để đi đường đèo cuối tuần, Mitsubishi Outlander có phù hợp không? Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0822,cho mình hỏi Kia Seltos hiện phí bảo hiểm thân vỏ năm đầu khoảng bao nhiêu?,neutral
+cmt_0823,Nissan Kicks nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: hộp số có lúc giật nhẹ.,negative
+cmt_0824,Mitsubishi Xpander làm mình bất ngờ vì camera và cảm biến hỗ trợ lái rất hữu ích. Gia đình mình ngồi thử đều khá hài lòng.,positive
+cmt_0825,Toyota Corolla Cross làm mình thất vọng ở chỗ hàng ghế sau hơi đứng lưng. Nếu hay chạy xa thì nên cân nhắc kỹ.,negative
+cmt_0826,Toyota Corolla Cross nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: chi phí phụ tùng chưa dễ chịu. Mình sẽ lái thử thêm lần nữa trước khi quyết.,negative
+cmt_0827,VinFast VF 6 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: nội thất nhiều nhựa cứng.,negative
+cmt_0828,Lái thử Honda City thấy êm.,positive
+cmt_0829,"Đi thử Nissan Kicks rồi, mình thấy nội thất nhiều nhựa cứng; dùng lâu chắc hơi mệt.",negative
+cmt_0830,Mazda 3 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: màn hình giải trí phản hồi chậm.,negative
+cmt_0831,"Nói thật là Toyota Corolla Cross chạy ổn, vô-lăng nhẹ, đi phố rất nhàn. So với Kia Seltos thì mình thích cảm giác lái hơn. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0832,"Đại lý báo VinFast VF 8 sắp có xe, mình muốn biết thêm về bản tiêu chuẩn và bản cao cấp! Bạn nào đã nhận xe rồi chia sẻ giúp nhé!",neutral
+cmt_0833,"Đại lý báo Ford Ranger sắp có xe, mình muốn biết thêm về lịch lái thử cuối tuần.",neutral
+cmt_0834,Toyota Vios làm mình thất vọng ở chỗ màn hình giải trí phản hồi chậm. Mua xe lần đầu dễ bị hấp dẫn bởi option nhưng nên lái thử.,negative
+cmt_0835,"Đại lý báo Mitsubishi Xpander sắp có xe, mình muốn biết thêm về chính sách bảo hành pin. Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0836,"nếu chọn xe cho gia đình, Mitsubishi Xpander là phương án sáng vì camera và cảm biến hỗ trợ lái rất hữu ích.",positive
+cmt_0837,"Mình đang so sánh Toyota Corolla Cross với VinFast VF 6, chủ yếu quan tâm dung tích cốp.",neutral
+cmt_0838,"Theo cảm nhận cá nhân, Hyundai Accent bản mới có treo xử lý ổ gà mềm. Ai mua xe lần đầu chắc sẽ dễ làm quen.",positive
+cmt_0839,VinFast VF 8 có ai dùng rồi cho xin thông tin về thông số tiêu hao trong đô thị không?,neutral
+cmt_0840,"Review nhanh: Mitsubishi Xpander động cơ phản hồi mượt, nhất là khi leo hầm chung cư. Nếu ưu tiên sự lành tính thì lựa chọn này ổn.",positive
+cmt_0841,"Sau một tuần dùng thử, với mức giá hiện tại, Hyundai Tucson chưa ổn vì nội thất nhiều nhựa cứng.",negative
+cmt_0842,"Đại lý báo VinFast VF 6 sắp có xe, mình muốn biết thêm về thời gian chờ nhận xe. Mình đang tham khảo thêm trước khi đặt cọc.",neutral
+cmt_0843,"Bạn nào có bảng thông số VinFast VF 8 bản mới, nhất là phần màu xe có sẵn ở đại lý, gửi mình với. Đang phân vân nên hỏi thêm kinh nghiệm người dùng.",neutral
+cmt_0844,"Bạn nào có bảng thông số Mitsubishi Xpander bản mới, nhất là phần khoảng sáng gầm, gửi mình với.",neutral
+cmt_0845,Kia Seltos tiết kiệm xăng khá ổn.,positive
+cmt_0846,"Đại lý báo Hyundai Accent sắp có xe, mình muốn biết thêm về khuyến mãi tháng này.",neutral
+cmt_0847,"Bạn nào có bảng thông số Kia Carnival bản mới, nhất là phần dung tích cốp, gửi mình với. Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0848,Ghế sau Kia Carnival ngồi chưa thoải mái.,negative
+cmt_0849,Nói thật là cho mình hỏi VinFast VF 8 hiện khoảng sáng gầm khoảng bao nhiêu? Mình cần thông tin thực tế hơn là brochure.,neutral
+cmt_0850,Mazda 3 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: hộp số có lúc giật nhẹ.,negative
+cmt_0851,Không biết mọi người thấy sao chứ cho mình hỏi Toyota Vios hiện chi phí bảo dưỡng mốc 20.000 km khoảng bao nhiêu? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành. #oto #reviewxe,neutral
+cmt_0852,Có ai đặt VinFast VF 8 chưa?,neutral
+cmt_0853,Toyota Vios tiết kiệm xăng khá ổn.,positive
+cmt_0854,"Đại lý báo Mazda 3 sắp có xe, mình muốn biết thêm về khuyến mãi tháng này.",neutral
+cmt_0855,Honda CR-V bản này đáng tiền.,positive
+cmt_0856,"Không biết mọi người thấy sao chứ giữa Mitsubishi Xpander và Mazda CX-5, mẫu nào hợp hơn nếu ưu tiên lịch lái thử cuối tuần? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.",neutral
+cmt_0857,"Sau một tuần dùng thử, với mức giá hiện tại, Suzuki XL7 chưa ổn vì đèn pha halogen hơi yếu. Mình sẽ lái thử thêm lần nữa trước khi quyết.",negative
+cmt_0858,"nếu chọn xe cho gia đình, VinFast VF 5 là phương án sáng vì màn hình giải trí dễ dùng.",positive
+cmt_0859,Kia Carnival làm mình thất vọng ở chỗ camera lùi mờ vào buổi tối. Gia đình mình ngồi sau không thoải mái lắm.,negative
+cmt_0860,"Sau một tuần dùng thử, cho mình hỏi Mitsubishi Outlander hiện giá lăn bánh tại Hà Nội khoảng bao nhiêu? Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0861,"Mình đang so sánh Hyundai Tucson với Suzuki XL7, chủ yếu quan tâm khoảng sáng gầm!",neutral
+cmt_0862,VinFast VF 5 có ai dùng rồi cho xin thông tin về phí bảo hiểm thân vỏ năm đầu không?,neutral
+cmt_0863,"Nếu thường xuyên đi đường đèo cuối tuần thì Suzuki XL7 hơi khó hợp, vì đi cao tốc vẫn bị bồng bềnh.",negative
+cmt_0864,"nhà mình cần xe để chạy đường hỗn hợp, Toyota Corolla Cross có phù hợp không? Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0865,"Review nhanh: giữa Hyundai Tucson và Kia Seltos, mẫu nào hợp hơn nếu ưu tiên lịch lái thử cuối tuần? #oto #reviewxe",neutral
+cmt_0866,"Bạn mình vừa lấy xe, VinFast VF 5 bản mới vẫn còn camera lùi mờ vào buổi tối. Nếu hay chạy xa thì nên cân nhắc kỹ.",negative
+cmt_0867,Honda City giá hơi cao.,negative
+cmt_0868,"Bạn nào có bảng thông số VinFast VF 6 bản mới, nhất là phần kích thước mâm lốp, gửi mình với.",neutral
+cmt_0869,Mình chưa ưng Ford Everest vì cách âm gầm còn ồn. So với Mazda CX-5 thì cảm giác kém thuyết phục hơn.,negative
+cmt_0870,"Nói thật là Hyundai Tucson phanh tự tin, không bị hụt, nhất là khi đi đường đèo cuối tuần. Mình chạy thử xong có thiện cảm hơn hẳn.",positive
+cmt_0871,"Mình xem xe ở đại lý, Toyota Vios nội thất hoàn thiện chắc tay, nhất là khi chạy cao tốc khoảng 120 km. Tầm giá này mình thấy rất đáng cân nhắc.",positive
+cmt_0872,Mazda CX-5 nhìn ngoài ổn nhưng trải nghiệm thực tế có vấn đề: màn hình giải trí phản hồi chậm.,negative
+cmt_0873,"Nói thật là Kia Carnival bản mới có đèn pha sáng và tự động khá thông minh! Đại lý tư vấn cũng rõ ràng, không ép phụ kiện!",positive
+cmt_0874,Ghế sau Ford Ranger ngồi chưa thoải mái.,negative
+cmt_0875,"Mình chưa đánh giá được Mitsubishi Outlander, đang cần hỏi thêm thông số tiêu hao trong đô thị. Nếu có bảng chi phí chi tiết thì càng tốt.",neutral
+cmt_0876,VinFast VF 5 làm mình bất ngờ vì thiết kế ngoại thất nhìn hiện đại. Gia đình mình ngồi thử đều khá hài lòng.,positive
+cmt_0877,Bản nào của Ford Ranger đáng mua?,neutral
+cmt_0878,"Mình mới lái thử, VinFast VF 6 bản mới có đi cao tốc ổn định. Đại lý tư vấn cũng rõ ràng, không ép phụ kiện.",positive
+cmt_0879,"Đại lý báo Hyundai Tucson sắp có xe, mình muốn biết thêm về khuyến mãi tháng này.",neutral
+cmt_0880,Nói thật là cho mình hỏi Suzuki XL7 hiện khuyến mãi tháng này khoảng bao nhiêu?,neutral
+cmt_0881,Mình chưa ưng VinFast VF 5 vì phanh đầu hành trình chưa thật tự tin. So với Toyota Vios thì cảm giác kém thuyết phục hơn.,negative
+cmt_0882,"Theo cảm nhận cá nhân, Peugeot 3008 bản mới có đi cao tốc ổn định. Tầm giá này mình thấy rất đáng cân nhắc. Mình sẽ lái thử thêm lần nữa trước khi quyết.",positive
+cmt_0883,Nói thật là cho mình hỏi Toyota Vios hiện kích thước mâm lốp khoảng bao nhiêu? Mình chưa lái thử nên chưa đánh giá cảm giác vận hành.,neutral
+cmt_0884,"Mình đang so sánh Mazda 3 với Mazda CX-5, chủ yếu quan tâm phí bảo hiểm thân vỏ năm đầu. Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0885,"Không biết mọi người thấy sao chứ Ford Everest chạy ổn, camera và cảm biến hỗ trợ lái rất hữu ích. So với Suzuki XL7 thì mình thích cảm giác lái hơn.",positive
+cmt_0886,"Theo cảm nhận cá nhân, Toyota Corolla Cross bản mới vẫn còn vô-lăng hơi nhẹ khi chạy nhanh. Đi thử xong mình hơi hụt hẫng.",negative
+cmt_0887,"Mình chưa đánh giá được Mitsubishi Outlander, đang cần hỏi thêm chi phí bảo dưỡng mốc 20.000 km. Mình cần thông tin thực tế hơn là brochure.",neutral
+cmt_0888,"Ở góc nhìn người dùng gia đình, nếu chọn xe cho gia đình, Mitsubishi Xpander là phương án sáng vì đèn pha sáng và tự động khá thông minh.",positive
+cmt_0889,Mình chưa ưng Nissan Kicks vì động cơ tăng tốc khá ì. So với Ford Everest thì cảm giác kém thuyết phục hơn.,negative
+cmt_0890,"Bạn mình vừa lấy xe, cho mình hỏi Toyota Vios hiện chính sách bảo hành pin khoảng bao nhiêu?",neutral
+cmt_0891,"Mình đang so sánh Ford Ranger với Suzuki XL7, chủ yếu quan tâm bản tiêu chuẩn và bản cao cấp. Nhà mình chủ yếu đi phố nên muốn hỏi người dùng thật.",neutral
+cmt_0892,"Ở góc nhìn người dùng gia đình, nhà mình cần xe để leo hầm chung cư, Kia Seltos có phù hợp không? Cần so sánh thêm vài mẫu cùng tầm giá.",neutral
+cmt_0893,"Mình mới lái thử, Mitsubishi Outlander vô-lăng nhẹ, đi phố rất nhàn, nhất là khi chạy đường hỗn hợp. Gia đình mình ngồi thử đều khá hài lòng.",positive
+cmt_0894,"Đại lý báo Mitsubishi Outlander sắp có xe, mình muốn biết thêm về thông số tiêu hao trong đô thị.",neutral
+cmt_0895,Mình khen Kia Seltos ở điểm đèn pha sáng và tự động khá thông minh; dùng hằng ngày thấy khá dễ chịu. Mình sẽ lái thử thêm lần nữa trước khi quyết.,positive
+cmt_0896,Đi thử Kia Carnival xong thấy hộp số sang số êm; trước đó mình không kỳ vọng nhiều.,positive
+cmt_0897,Mình khen Toyota Vios ở điểm treo xử lý ổ gà mềm; dùng hằng ngày thấy khá dễ chịu. Mình sẽ lái thử thêm lần nữa trước khi quyết.,positive
+cmt_0898,"Mình chưa đánh giá được Honda City, đang cần hỏi thêm dung tích cốp! Mình cần thông tin thực tế hơn là brochure!",neutral
+cmt_0899,"Nếu thường xuyên đi mưa lớn thì Kia Carnival hơi khó hợp, vì camera lùi mờ vào buổi tối.",negative
+cmt_0900,"Bạn mình vừa lấy xe, nhà mình cần xe để đưa đón con đi học, Honda City có phù hợp không?",neutral
